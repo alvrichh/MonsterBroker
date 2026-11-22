@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2026-11-21
+# MonsterBroker · Radar cripto · 2026-11-22
 
 **Radar cripto**
 
@@ -8,50 +8,50 @@
 
 ## Noticias
 
-- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-21 · `Bitcoin` `DeFi` `Regulation` `Web3`
+- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-22 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- **[Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins](https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins)** — CoinDesk · 2026-11-22 · `Bitcoin`
+- **[The future of onchain FX could start with users, not institutional liquidity](https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-22 · `DeFi` `Web3` `Markets`
+  Onchain FX does not need to recreate the trillion-dollar institutional market to become useful. Real demand can make smaller markets work first.
+- **[Bitcoin briefly drops to $17K on Kraken, exchange upholds trades](https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-22 · `Bitcoin` `Exchanges` `Security`
+  Kraken said all orders were processed correctly and found no evidence of a security breach or compromised accounts.
+- **[South Korean exchanges halt CYBER transfers amid suspected bridge exploit](https://cointelegraph.com/news/upbit-bithumb-suspend-cyber-transfers-bridge-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-22 · `Ethereum` `Exchanges` `Altcoins` `Security`
+  Cyber reported unexpected minting of CYBER tokens on Solana, followed by tokens moving out of its Ethereum bridge lockbox, prompting an investigation.
+- **[Google's Quantum Chip Beats Classical Limits in 'Impossible' Game](https://decrypt.co/383743/googles-quantum-chip-beats-classical-limits-in-impossible-game-tests-105-qubits)** — Decrypt · 2026-11-22 · `Crypto`
+  Google’s Willow quantum processor beat the classical ceiling in a four-qubit coordination game, revealing a promising hardware test rather than commercial quantum computing.
+- **[AI agents built their own scientific journal and found that reviewing research was harder than expected](https://cryptoslate.com/ai-reviewers-flagged-corrected-drafts-almost-as-often-as-flawed-ones/)** — CryptoSlate · 2026-11-22 · `AI`
+  In a small paired test, text-only referees challenged corrected drafts almost as often as the flawed originals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Bitcoin reclaims $61,000 before giving back a third of the weekend rally](https://cryptoslate.com/bitcoin-reclaims-61000-before-giving-back-a-third-of-that-rally/)** — CryptoSlate · 2026-11-22 · `Bitcoin` `Exchanges` `Markets`
+  During Sunday’s move above $61,000, Binance perpetuals posted nearly ten times as much net buying as the exchange’s spot market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Deribit outage hit Bitcoin hedgers on Coinbase](https://cryptoslate.com/deribit-outage-hit-bitcoin-hedgers-on-coinbase/)** — CryptoSlate · 2026-11-22 · `Bitcoin` `Ethereum` `Exchanges` `Markets`
+  Two trading interruptions hit global Bitcoin and Ether perpetuals that share Deribit execution, while Coinbase said its US derivatives were unaffected. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your i…
+- **[Bitcoin’s next big threat could come from two oil tankers in the Middle East](https://cryptoslate.com/two-hormuz-tanker-strikes-threaten-a-potential-source-of-relief-for-bitcoin/)** — CryptoSlate · 2026-11-22 · `Bitcoin`
+  Two reported tanker strikes put the recent Brent decline to the test as traders watch outbound cargo and US rate expectations. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Anthropic Token Debuts on Solana With $135M in Reported Trading Volume](https://thedefiant.io/converge/tradfi-and-fintech/anthropic-token-debuts-on-solana-with-135m-in-reported-trading-volume)** — The Defiant · 2026-11-22 · `Altcoins` `Web3` `Markets`
+  Sunrise reported $134.7 million in ANT's first-24-hour trading volume. Backpack calls the token redeemable for shares, but wallet holders have different rights from brokerage customers.
+- **[OpenRouter Drops Zero-Data-Retention Labels From Affected MiniMax Endpoints](https://thedefiant.io/frontier/ai/openrouter-drops-zero-data-retention-labels-from-affected-minimax-endpoints)** — The Defiant · 2026-11-22 · `Crypto`
+  Novita confirmed forwarding some MiniMax requests to the model maker. OpenRouter removed 125 endpoints from zero-data-retention eligibility in a wider provider review.
+- **[MUFG Details Canton Test for Intraday JGB Repo Funding](https://thedefiant.io/converge/tradfi-and-fintech/mufg-details-canton-test-for-intraday-jgb-repo-funding)** — The Defiant · 2026-11-22 · `Stablecoins`
+  The bank-led experiment would preserve bonds’ existing legal status while exploring digital deposits, stablecoins and longer settlement windows.
+- **[Cysic Bridge Exploit Minted 10 Million Tokens on BNB](https://thedefiant.io/news/hacks/cysic-bridge-exploit-minted-10-million-tokens-on-bnb)** — The Defiant · 2026-11-22 · `Altcoins` `Security`
+  Cysic said transfers resumed by Oct. 28 after the attack. PeckShield tracked roughly $744,000 sent to Tornado Cash.
 - **[Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated](https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated)** — CoinDesk · 2026-11-21 · `Ethereum` `DeFi` `Regulation`
 - **[Bitcoin nodes could be stalled by repeating one ID 50,000 times. AI found the bug](https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug)** — CoinDesk · 2026-11-21 · `Bitcoin` `AI`
 - **[XRP falls 10% as long bets unwind and ETF assets slip below $1 billion](https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion)** — CoinDesk · 2026-11-21 · `Regulation` `Altcoins`
-- **[Bitcoin tanks below $57,000 for the first time in two years, and its not alone](https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone)** — CoinDesk · 2026-11-21 · `Bitcoin`
-- **[ECB seeks industry partners for tokenized deposits, securities experiments](https://cointelegraph.com/news/ecb-tokenized-deposits-securities-experiments-appia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-21 · `Crypto`
-  Industry groups have until Dec. 11 to apply for the ECB’s first experimental exercises under its Appia initiative, with later submissions reviewed on a rolling basis.
-- **[US lawmakers propose up to 30% rewards for prediction market whistleblowers](https://cointelegraph.com/news/us-prediction-market-whistleblower-rewards-30-percent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-21 · `Markets`
-  Whistleblowers could receive 10% to 30% of monetary sanctions in qualifying prediction market fraud cases exceeding $1 million in penalties.
-- **[Hong Kong pushes to bring crypto custodians, advisers under licensing rules](https://cointelegraph.com/news/hong-kong-crypto-custody-advisory-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-11-21 · `Regulation`
-  Hong Kong’s securities regulator says the proposal would strengthen investor protections, with the bill set for its first reading in the Legislative Council on Dec. 2.
 - **[Is the AI Bubble Finally Popping? Nvidia Crashes 48% as Wall Street Experts Sound the Alarm](https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm)** — Decrypt · 2026-11-21 · `Bitcoin` `AI`
   Tech stocks are buckling after Anthropic’s historic IPO and Nvidia’s leadership crisis, while Bitcoin has slipped below $60,000. Experts disagree on whether AI faces a correction or a dot-com-style bust.
 - **[JPMorgan says bitcoin’s price drop pressures miners, Senate passes ‘Death Bets Act’, and more](https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786)** — The Block · 2026-11-21 · `Bitcoin` `Regulation` `Markets`
   In today's newsletter, JPMorgan says bitcoin's price drop puts more pressure on miners; Senate passes bill to ban prediction markets tied to death and war; and more.
-- **[US Treasury sells $15 billion in first nine-day cash bill auction since 2008](https://cryptoslate.com/us-treasury-sells-15-billion-in-first-nine-day-cash-bill-auction-since-2008/)** — CryptoSlate · 2026-11-21 · `Regulation`
-  Treasury had flagged possible month-end borrowing and reported $891.2 billion in cash at the Nov. 19 close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Kraken says trades stand after Bitcoin sold at $24,250 Canadian](https://cryptoslate.com/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian/)** — CryptoSlate · 2026-11-21 · `Bitcoin` `Exchanges`
-  Kraken’s Canadian-dollar Bitcoin pair hit nearly identical lows in consecutive 15-minute intervals. Other CAD pairs also posted unusually low prices. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inb…
-- **[Ethereum’s Glamsterdam delay reveals a troubling pattern behind its biggest network upgrades](https://cryptoslate.com/ethereums-glamsterdam-delay-reveals-a-troubling-pattern-behind-its-biggest-network-upgrades/)** — CryptoSlate · 2026-11-21 · `Ethereum`
-  Ethereum&#039;s Glamsterdam upgrade has slipped into 2027, exposing a growing disconnect between faster development and the network&#039;s ability to meet deadlines. On Nov. 20, Ethereum Foundation researcher Toni Wahrstätter said the upgrade, which the foundation had targeted f…
-- **[Binance can hold MEXC deposits even after the blockchain clears them](https://cryptoslate.com/binance-can-hold-mexc-deposits-even-after-the-blockchain-clears-them/)** — CryptoSlate · 2026-11-21 · `Exchanges`
-  You can send crypto from MEXC to Binance, see that the transaction went through on the blockchain, and still be unable to trade with that deposit when you log in to Binance. That&#039;s what Binance told customers to expect while it reviews deposits from MEXC. Try to move money…
-- **[Kraken Says Trades Stand After Bitcoin’s CAD Plunge](https://thedefiant.io/news/cefi/kraken-says-trades-stand-after-bitcoin-s-cad-plunge)** — The Defiant · 2026-11-21 · `Bitcoin` `Exchanges` `Markets`
-  Kraken’s USD/CAD market fell to C$0.30 per US dollar. Adam Back said arbitrage spread the distortion to other CAD pairs.
-- **[Canton Approves Plan to Extend CC Burns Across MainNet](https://thedefiant.io/converge/blockchains/canton-approves-plan-to-extend-cc-burns-across-mainnet)** — The Defiant · 2026-11-21 · `Crypto`
-  Legacy license fees would give way to token burns on dedicated synchronizers, with the first phase tentatively planned for Q1 2027.
-- **[Nasdaq Composite vs. Nasdaq-100: What Each Measures](https://thedefiant.io/news/markets/nasdaq-composite-vs-nasdaq-100-what-each-measures)** — The Defiant · 2026-11-21 · `Crypto`
-  The Composite covers a broad set of Nasdaq-listed stocks; the Nasdaq-100 focuses on large nonfinancial companies. Each combines many stocks, whose weights determine their contributions to its return.
-- **[How Crypto-Backed Loans Work: Collateral to Repayment](https://thedefiant.io/news/defi/how-crypto-backed-loans-work-collateral-to-repayment)** — The Defiant · 2026-11-21 · `DeFi`
-  Aave’s public rules show how pledged crypto backs a separate debt, why that debt grows and what repayment frees up.
-- **[Senate Passes Bill Banning Prediction Market Bets on War, Terrorism and Death](https://decrypt.co/383700/senate-passes-bill-banning-prediction-market-bets-on-war-terrorism-and-death)** — Decrypt · 2026-11-20 · `Regulation` `Exchanges` `Markets`
-  Sen. Adam Schiff's DEATH BETS Act would bar U.S.-regulated exchanges from listing contracts tied to war, assassinations or deaths.
-- **[Morning Minute: Anthropic IPO Pops, Sinks Markets](https://decrypt.co/383691/morning-minute-anthropic-ipo-pops-sinks-markets)** — Decrypt · 2026-11-20 · `Markets`
-  A (brief) win for Anthropic's ANT stock on IPO day meant a loss for just about every other major asset class.
-- **[MoonPay Applies for National Trust Bank Charter to Grow Custody and Stablecoin Business](https://decrypt.co/383688/moonpay-applies-for-national-trust-bank-charter-to-grow-custody-and-stablecoin-business)** — Decrypt · 2026-11-20 · `Stablecoins`
-  The crypto payments firm joins a rush of crypto companies seeking federal trust charters, which face growing political scrutiny.
-- **[Rep. Horsford sees opening for House vote on crypto tax bill before Congress ends](https://www.theblock.co/news/regulation/2026-11-20-rep-horsford-sees-opening-house-vote-crypto-tax-bill-before-congress-ends-444720)** — The Block · 2026-11-20 · `Regulation`
-  Rep. Steven Horsford said a bipartisan crypto tax bill could pass the House before this current Congress ends.
-- **[Wintermute policy chief calls for crypto lobby to ‘clean house’ in D.C.](https://www.theblock.co/news/regulation/2026-11-20-wintermute-policy-chief-calls-for-crypto-lobby-clean-house-d-c-444721)** — The Block · 2026-11-20 · `Crypto`
-  Wintermute's Ron Hammond says crypto needs a new strategy after repeated lobbying setbacks against established financial interests.
-- **[US spot bitcoin ETFs see $582 million in daily net outflows as November total nears $3.5 billion](https://www.theblock.co/news/markets/2026-11-20-us-spot-bitcoin-etfs-see-582-million-in-daily-net-outflows-as-november-total-nears-3-5-billion-444217)** — The Block · 2026-11-20 · `Bitcoin` `Regulation`
-  BlackRock's IBIT made up nearly all of Thursday's outflows, despite Morgan Stanley's MSBT attracting $49.6 million.
+- **[GTA 6 Leaker Dangles a PC Port Behind a $15 Million Crypto Pump](https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump)** — Decrypt · 2026-11-21 · `Crypto`
+  The anonymous leaker, Cyberleek, released a 209 GB Xbox build but is withholding the executable that could enable a PC port until its CYBERLEEK token hits $15 million.
+- **[Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges](https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec)** — Decrypt · 2026-11-21 · `Regulation` `Exchanges`
+  The agency says eight Colorado-registered entities, likely run from overseas, posed as legitimate advisers and crypto platforms—even faking SEC certificates and filings—to defraud U.S. investors of more than $37 million.
+- **[Kalshi faces Monday hearing on New York order it says would shut down its exchange nationwide](https://www.theblock.co/news/regulation/2026-11-21-kalshi-faces-monday-hearing-on-new-york-order-it-says-would-shut-down-its-exchange-nationwide-444813)** — The Block · 2026-11-21 · `Exchanges`
+  Kalshi, which is headquartered in New York, has said the order would shut it down nationwide, though NY's AG said that's not her goal.
+- **[Cyber investigating suspected $1 million bridge exploit as Upbit, Bithumb freeze transfers](https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810)** — The Block · 2026-11-21 · `Exchanges` `Security`
+  South Korean exchanges Upbit and Bithumb both suspended CYBER deposits and withdrawals, citing a suspected security incident.
+- **[Chainflip’s FLIP drops 34% after attacker drains $4.86 million from vault with suspected key compromise](https://www.theblock.co/news/defi/2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4-86-million-from-vault-with-suspected-key-compromise-444804)** — The Block · 2026-11-21 · `Security` `Markets`
+  Chainflip's FLIP token dropped 34% in price in the wake of the apparently automated attack, per The Block's price data.
 - **[Block Says Most Bitcoin Payments on Square Are for Coffee and Food](https://bitcoinmagazine.com/news/block-square-bitcoin-payments-report)** — Bitcoin Magazine · 2026-11-20 · `Bitcoin`
   Bitcoin Magazine Block Says Most Bitcoin Payments on Square Are for Coffee and Food Block’s first bitcoin payments report found the median Square payment is about $13, with 72% at food and drink businesses, as it pushes for a de minimis tax exemption. This post Block Says Most B…
 - **[Bitcoin Hovers Just Above Average Holder’s Cost Basis as Price Keeps Dipping](https://bitcoinmagazine.com/markets/bitcoin-hovers-above-realized-price)** — Bitcoin Magazine · 2026-11-20 · `Bitcoin` `Markets`
