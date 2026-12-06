@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "headline": "Radar cripto",
   "insight": "Titulares recientes de medios cripto, agrupados por tema. Resumen con IA no disponible.",
   "items": [
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -15,6 +15,248 @@
         "DeFi",
         "Regulation",
         "Web3"
+      ]
+    },
+    {
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "source": "Cointelegraph",
+      "date": "2026-12-06",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "source": "Cointelegraph",
+      "date": "2026-12-06",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
+      "tags": [
+        "DeFi",
+        "Regulation",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "source": "Cointelegraph",
+      "date": "2026-12-06",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Regulations went into effect last December to address concerns about children’s health.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "source": "Decrypt",
+      "date": "2026-12-06",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-B1-decrypt-style-gID_7.png",
+      "tags": [
+        "Bitcoin",
+        "Security"
+      ]
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "source": "Decrypt",
+      "date": "2026-12-06",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg",
+      "tags": [
+        "Ethereum",
+        "DeFi",
+        "Security"
+      ]
+    },
+    {
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "source": "Decrypt",
+      "date": "2026-12-06",
+      "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "source": "Decrypt",
+      "date": "2026-12-06",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png",
+      "tags": [
+        "Bitcoin",
+        "AI"
+      ]
+    },
+    {
+      "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+      "source": "CryptoSlate",
+      "date": "2026-12-06",
+      "url": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+      "summary": "A model using Derive prices puts Friday’s settlement range at $38,848 to $50,512, with expiry after both the Fed decision and CPI. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-volatility.webp",
+      "tags": [
+        "Bitcoin",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Binance plans to move crypto to new wallets. Here’s what customers will see",
+      "source": "CryptoSlate",
+      "date": "2026-12-06",
+      "url": "https://cryptoslate.com/binance-plans-to-move-crypto-to-new-wallets-heres-what-customers-will-see/",
+      "summary": "The exchange expects large internal transfers on public blockchains before it updates its proof of reserves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/binance-wallet-migration.webp",
+      "tags": [
+        "Exchanges",
+        "Web3"
+      ]
+    },
+    {
+      "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
+      "source": "CryptoSlate",
+      "date": "2026-12-06",
+      "url": "https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/",
+      "summary": "The Dec. 3 preprint recorded no real payments, while a live dating-app case shows where human workers still played a role. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/romance-scam-payment-request.webp",
+      "tags": [
+        "Security",
+        "AI"
+      ]
+    },
+    {
+      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+      "source": "CryptoSlate",
+      "date": "2026-12-06",
+      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+      "summary": "Nakamoto doubled its Bitcoin put coverage before the selloff, and Kraken’s daily valuation determines how much the options can help on the loan. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/nakamoto-kraken-bitcoin-put-hedge.webp",
+      "tags": [
+        "Bitcoin",
+        "Exchanges",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+      "source": "The Defiant",
+      "date": "2026-12-06",
+      "url": "https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes",
+      "summary": "The US attorney general said export investigations were still underway and described the chipmaker as a cooperative partner.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0af1ecd88c7cf401c28da5a9f7d3d0371f830c30-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "Crypto"
+      ]
+    },
+    {
+      "title": "Binance-Listed Cold Wallets Receive Over 273,500 BTC",
+      "source": "The Defiant",
+      "date": "2026-12-06",
+      "url": "https://thedefiant.io/news/security/binance-listed-cold-wallets-receive-over-273-500-btc",
+      "summary": "Bitcoin records match six large transfers to addresses the exchange named for its security upgrade. Binance says customers don’t need to move their funds.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/3cd01b78ba1958bb118ac312cc65dad2783a04a7-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "Bitcoin",
+        "Exchanges",
+        "Web3"
+      ]
+    },
+    {
+      "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
+      "source": "The Defiant",
+      "date": "2026-12-06",
+      "url": "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
+      "summary": "The outlet also reported that the NSA sometimes slows unreleased models and that the labs had not cracked encryption.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ef7387cbe8c8d930b077667e5ec48f0fa09e466b-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+      "source": "The Defiant",
+      "date": "2026-12-06",
+      "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+      "summary": "The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/66cf2d8fe01105875658d3fb4f1bffc39d25371f-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "Ethereum",
+        "Layer 2",
+        "Security",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+      "source": "NewsBTC",
+      "date": "2026-12-06",
+      "url": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
+      "summary": "Robert Kiyosaki says he has exited crypto over AI hacking fears. We look at his earlier Bitcoin sale, the latest crash and what researchers actually found.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/robert-kiyosaki-crypto-ai-fears-featured-750x422.jpg",
+      "tags": [
+        "Bitcoin",
+        "Security",
+        "Markets",
+        "AI"
+      ]
+    },
+    {
+      "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
+      "source": "NewsBTC",
+      "date": "2026-12-06",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
+      "summary": "Bitcoin miner wallets holding $471 million have reportedly become active after nearly 17 years. Their holdings equal roughly 24 days of new Bitcoin issuance.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-dormant-miner-wallets-featured-750x422.jpg",
+      "tags": [
+        "Bitcoin",
+        "Web3"
+      ]
+    },
+    {
+      "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
+      "source": "NewsBTC",
+      "date": "2026-12-06",
+      "url": "https://www.newsbtc.com/regulation/genius-act-stablecoin-rules-white-house/",
+      "summary": "US credit unions are moving closer to a new stablecoin framework after the NCUA submitted its final rule for White House review. Questions remain over withdrawal times and consumer protection.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/genius-act-stablecoin-white-house-featured-750x422.jpg",
+      "tags": [
+        "Stablecoins"
+      ]
+    },
+    {
+      "title": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
+      "source": "NewsBTC",
+      "date": "2026-12-06",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/",
+      "summary": "Bitcoin mining revenue per unit of computing power has fallen below $20, putting older mining machines under heavy pressure despite an expected difficulty cut.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-miners-revenue-pressure-featured-750x422.jpg",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "A security warning about the BN254 curve",
+      "source": "Ethereum Foundation",
+      "date": "2026-12-06",
+      "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "summary": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk. ETH and tokens h…",
+      "image": "",
+      "tags": [
+        "Ethereum",
+        "DeFi",
+        "Security"
       ]
     },
     {
@@ -59,64 +301,6 @@
       "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
       "summary": "",
       "image": "",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "source": "Cointelegraph",
-      "date": "2026-12-05",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
-      "tags": [
-        "Exchanges",
-        "Web3"
-      ]
-    },
-    {
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "source": "Cointelegraph",
-      "date": "2026-12-05",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
-      "tags": [
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "source": "Cointelegraph",
-      "date": "2026-12-05",
-      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "source": "Decrypt",
-      "date": "2026-12-05",
-      "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png",
-      "tags": [
-        "Security",
-        "Markets",
-        "AI"
-      ]
-    },
-    {
-      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "source": "Decrypt",
-      "date": "2026-12-05",
-      "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
       "tags": [
         "Bitcoin"
       ]
@@ -175,192 +359,6 @@
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/10/Pics-22.jpg",
       "tags": [
         "Bitcoin"
-      ]
-    },
-    {
-      "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-05",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
-      "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bi…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Flash-Crash-Sends-BTC-Toward-42000-in-Under-an-Hour.jpg",
-      "tags": [
-        "Bitcoin",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
-      "source": "CryptoSlate",
-      "date": "2026-12-05",
-      "url": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
-      "summary": "Futures still favored a quarter-point December hike as US spot Bitcoin ETFs logged another day of outflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-treasury-yields.webp",
-      "tags": [
-        "Bitcoin",
-        "Regulation",
-        "Markets"
-      ]
-    },
-    {
-      "title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
-      "source": "CryptoSlate",
-      "date": "2026-12-05",
-      "url": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
-      "summary": "The first-half window for my forecast closed months ago. Now I want to know who buys Bitcoin on the next weak day. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-forecast-timing.webp",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
-      "source": "CryptoSlate",
-      "date": "2026-12-05",
-      "url": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
-      "summary": "Shareholders now see a company-reported total in place of the wallet addresses they used to check balances on-chain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-wallet-visibility.webp",
-      "tags": [
-        "Bitcoin",
-        "Web3"
-      ]
-    },
-    {
-      "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
-      "source": "CryptoSlate",
-      "date": "2026-12-05",
-      "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-      "summary": "Bitcoin fell below $42,000 on Friday as crypto liquidations topped $7 billion over two days, according to Alphractal’s tally. Data from Alphractal showed that crypto exchanges liquidated more than 832,000 positions on Dec. 3 and 4, as investors rushed to reduce their exposure to…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade.webp",
-      "tags": [
-        "Bitcoin",
-        "Exchanges",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Bitcoin Falls Below $41,000 on Coinbase and Bitstamp",
-      "source": "The Defiant",
-      "date": "2026-12-05",
-      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp",
-      "summary": "Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/417fd758e78fec7f4e7a37f61a69b209290b75e0-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Bitcoin",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core",
-      "source": "The Defiant",
-      "date": "2026-12-05",
-      "url": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
-      "summary": "Aave V3’s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/b5c0fba45a869f093c733ce50ef9e383b244dfb6-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Ethereum",
-        "DeFi",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Ether Hits Lowest Coinbase Price Since January 2023",
-      "source": "The Defiant",
-      "date": "2026-12-05",
-      "url": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023",
-      "summary": "Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also fell below its Friday low on the exchange.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/98ca2d781154954ff03fa44339da926d2862c77d-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "Exchanges",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024",
-      "source": "The Defiant",
-      "date": "2026-12-05",
-      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024",
-      "summary": "Saturday’s drop undercut Friday’s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/92d939f2a695f08ba5bb05d7ed30de43599312c4-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Bitcoin",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "source": "Decrypt",
-      "date": "2026-12-04",
-      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ]
-    },
-    {
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "source": "Decrypt",
-      "date": "2026-12-04",
-      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg",
-      "tags": [
-        "Bitcoin",
-        "Regulation"
-      ]
-    },
-    {
-      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-      "source": "The Block",
-      "date": "2026-12-04",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-      "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-21.png",
-      "tags": [
-        "Exchanges",
-        "Altcoins"
-      ]
-    },
-    {
-      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-      "source": "The Block",
-      "date": "2026-12-04",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-      "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1229892421-scaled-e1796386930773.jpg",
-      "tags": [
-        "Bitcoin",
-        "AI"
-      ]
-    },
-    {
-      "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined",
-      "source": "NewsBTC",
-      "date": "2026-12-04",
-      "url": "https://www.newsbtc.com/crypto-news/hyperliquid-revenue-blackrock-report/",
-      "summary": "BlackRock’s latest research puts Hyperliquid ahead of Ethereum, Solana and BNB Chain in combined revenue. Its new USDC income could further strengthen its business model.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/hyperliquid-blackrock-revenue-featured-750x422.jpg",
-      "tags": [
-        "Ethereum",
-        "Stablecoins",
-        "Altcoins"
-      ]
-    },
-    {
-      "title": "Zcash Price Breaks Above $900, $7.79 Million in Wallet Transfers Reported",
-      "source": "NewsBTC",
-      "date": "2026-12-04",
-      "url": "https://www.newsbtc.com/altcoin-news/zcash-wallets-binance-wintermute/",
-      "summary": "Three Zcash wallets reportedly received 9,189 ZEC from Binance and Wintermute. Arkham records and Zcash’s price recovery offer a closer look at the reported flows.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/zcash-whale-transfers-featured-750x422.jpg",
-      "tags": [
-        "Exchanges",
-        "Web3",
-        "Markets"
       ]
     }
   ]
