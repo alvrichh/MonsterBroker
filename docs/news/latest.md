@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2026-12-06
+# MonsterBroker · Radar cripto · 2026-12-07
 
 **Radar cripto**
 
@@ -8,59 +8,59 @@
 
 ## Noticias
 
-- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-06 · `Bitcoin` `DeFi` `Regulation` `Web3`
+- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-07 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- **[Payward wins conditional OCC approval for US national trust bank](https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-06 · `Regulation`
-  The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.
-- **[France’s DeFi liability proposal could leave platforms paying](https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-06 · `DeFi` `Regulation` `Web3`
-  France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.
-- **[Meta has cut 1.5M teen accounts following Australia social media ban: Reuters](https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-06 · `Regulation`
-  Regulations went into effect last December to address concerns about children’s health.
-- **[This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop](https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks)** — Decrypt · 2026-12-06 · `Bitcoin` `Security`
-  Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.
-- **[Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw](https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw)** — Decrypt · 2026-12-06 · `Ethereum` `DeFi` `Security`
-  The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.
-- **[What Is Amazon Ergo? The Open-Weights AI Model Built for Coding](https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding)** — Decrypt · 2026-12-06 · `AI`
-  Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.
-- **[AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI](https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai)** — Decrypt · 2026-12-06 · `Bitcoin` `AI`
-  The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.
-- **[Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry](https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/)** — CryptoSlate · 2026-12-06 · `Bitcoin` `Markets`
-  A model using Derive prices puts Friday’s settlement range at $38,848 to $50,512, with expiry after both the Fed decision and CPI. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Binance plans to move crypto to new wallets. Here’s what customers will see](https://cryptoslate.com/binance-plans-to-move-crypto-to-new-wallets-heres-what-customers-will-see/)** — CryptoSlate · 2026-12-06 · `Exchanges` `Web3`
-  The exchange expects large internal transfers on public blockchains before it updates its proof of reserves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[AI agents reached a payment request in 21 of 190 simulated romance-scam runs](https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/)** — CryptoSlate · 2026-12-06 · `Security` `AI`
-  The Dec. 3 preprint recorded no real payments, while a live dating-app case shows where human workers still played a role. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan](https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/)** — CryptoSlate · 2026-12-06 · `Bitcoin` `Exchanges` `Markets`
-  Nakamoto doubled its Bitcoin put coverage before the selloff, and Kraken’s daily valuation determines how much the options can help on the loan. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes](https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes)** — The Defiant · 2026-12-06 · `Crypto`
-  The US attorney general said export investigations were still underway and described the chipmaker as a cooperative partner.
-- **[Binance-Listed Cold Wallets Receive Over 273,500 BTC](https://thedefiant.io/news/security/binance-listed-cold-wallets-receive-over-273-500-btc)** — The Defiant · 2026-12-06 · `Bitcoin` `Exchanges` `Web3`
-  Bitcoin records match six large transfers to addresses the exchange named for its security upgrade. Binance says customers don’t need to move their funds.
-- **[US Sought Pause on AI Research Into Breaking Encryption: Axios](https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios)** — The Defiant · 2026-12-06 · `AI`
-  The outlet also reported that the NSA sometimes slows unreleased models and that the labs had not cracked encryption.
-- **[Ethereum Foundation Urges Tornado Cash Withdrawals](https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals)** — The Defiant · 2026-12-06 · `Ethereum` `Layer 2` `Security` `Web3`
-  The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected.
-- **[Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears](https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/)** — NewsBTC · 2026-12-06 · `Bitcoin` `Security` `Markets` `AI`
-  Robert Kiyosaki says he has exited crypto over AI hacking fears. We look at his earlier Bitcoin sale, the latest crash and what researchers actually found.
-- **[Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years](https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/)** — NewsBTC · 2026-12-06 · `Bitcoin` `Web3`
-  Bitcoin miner wallets holding $471 million have reportedly become active after nearly 17 years. Their holdings equal roughly 24 days of new Bitcoin issuance.
-- **[GENIUS Act Stablecoin Rules for Credit Unions Reach White House](https://www.newsbtc.com/regulation/genius-act-stablecoin-rules-white-house/)** — NewsBTC · 2026-12-06 · `Stablecoins`
-  US credit unions are moving closer to a new stablecoin framework after the NCUA submitted its final rule for White House review. Questions remain over withdrawal times and consumer protection.
-- **[Bitcoin Miners Face Record Pressure With Hashprice Below $20](https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/)** — NewsBTC · 2026-12-06 · `Bitcoin`
-  Bitcoin mining revenue per unit of computing power has fallen below $20, putting older mining machines under heavy pressure despite an expected difficulty cut.
-- **[A security warning about the BN254 curve](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)** — Ethereum Foundation · 2026-12-06 · `Ethereum` `DeFi` `Security`
-  This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk. ETH and tokens h…
-- **[FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns](https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns)** — CoinDesk · 2026-12-05 · `Regulation` `Exchanges`
-- **[Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper](https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper)** — CoinDesk · 2026-12-05 · `Stablecoins` `Regulation`
-- **[Lottura unveils blockchain-based transparent global lottery powered by crypto](https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto)** — CoinDesk · 2026-12-05 · `Crypto`
-- **[Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed)** — CoinDesk · 2026-12-05 · `Bitcoin`
-- **[StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more](https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718)** — The Block · 2026-12-05 · `Bitcoin` `Markets`
-  In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.
-- **[Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters](https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761)** — The Block · 2026-12-05 · `Bitcoin`
-  Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.
-- **[Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder](https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin)** — Bitcoin Magazine · 2026-12-05 · `Bitcoin`
-  Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capi…
-- **[Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff](https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control)** — Bitcoin Magazine · 2026-12-05 · `Bitcoin`
-  Bitcoin Magazine Adam Back Says Bitcoin&#8217;s Quantum Response Is &#8216;Under Control&#8217; After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This p…
-- **[Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call](https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan)** — Bitcoin Magazine · 2026-12-05 · `Bitcoin`
-  Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $2…
+- **[Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings](https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings)** — CoinDesk · 2026-12-07 · `Regulation`
+- **[Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt](https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt)** — CoinDesk · 2026-12-07 · `Crypto`
+- **[Quantum-safe bitcoin payments now cost about $1, down from as much as $200](https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200)** — CoinDesk · 2026-12-07 · `Bitcoin`
+- **[NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours](https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours)** — CoinDesk · 2026-12-07 · `Stablecoins` `Markets`
+- **[BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks](https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-07 · `Bitcoin` `Security`
+  Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.
+- **[CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-07 · `Exchanges` `AI`
+  Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.
+- **[Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-07 · `Bitcoin`
+  Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.
+- **[Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero](https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero)** — Decrypt · 2026-12-07 · `Bitcoin` `Security`
+  Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.
+- **[Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return](https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang)** — Decrypt · 2026-12-07 · `Crypto`
+  The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles.
+- **[Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?](https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin)** — Decrypt · 2026-12-07 · `Bitcoin` `Markets`
+  Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.
+- **[BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan](https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan)** — Decrypt · 2026-12-07 · `Bitcoin` `Exchanges`
+  The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.
+- **[Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments](https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139)** — The Block · 2026-12-07 · `Bitcoin` `Regulation` `AI`
+  Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.
+- **[DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)** — The Block · 2026-12-07 · `DeFi` `Altcoins`
+  DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.
+- **[DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)** — The Block · 2026-12-07 · `Web3`
+  DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.
+- **[Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)** — The Block · 2026-12-07 · `Bitcoin`
+  Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.
+- **[Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying](https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum)** — Bitcoin Magazine · 2026-12-07 · `Bitcoin` `Exchanges`
+  Bitcoin Magazine Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exp…
+- **[The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde](https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde)** — Bitcoin Magazine · 2026-12-07 · `Bitcoin`
+  Bitcoin Magazine The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde From The Quantum Issue: Hourglass, a response to proposals to freeze Satoshi-era bitcoin to prevent quantum-theft. This post The Quantum Issue: Hourglass, A Radical Post-Qu…
+- **[Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin](https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger)** — Bitcoin Magazine · 2026-12-07 · `Bitcoin`
+  Bitcoin Magazine Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin Tesla (TSLA) said Monday that talks to merge with SpaceX have ended after the two companies&#8217; special committees could not agree on terms, including valuation, closing the…
+- **[BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures](https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum)** — Bitcoin Magazine · 2026-12-07 · `Bitcoin` `Exchanges`
+  Bitcoin Magazine BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures The Bitcoin Security Consortium, whose nine members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said Monday it will fund, review and test the post-quantu…
+- **[A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo](https://cryptoslate.com/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo/)** — CryptoSlate · 2026-12-07 · `Bitcoin` `Web3`
+  Two challenges to proposed Yes outcomes preceded a clarification on which wallet records can count toward the year-end contract. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Bitcoin’s biggest problem after the quantum crash may no longer be the sellers](https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/)** — CryptoSlate · 2026-12-07 · `Bitcoin` `Markets`
+  Bitcoin rebounded toward $48,000 on Monday after falling below $41,000 over the weekend, but the recovery has yet to show convincing evidence that buyers are returning. The weekend crash marked Bitcoin&#039;s lowest level since January 2024, as concerns about advances in artific…
+- **[The race to break Bitcoin’s cryptography now has a real time leaderboard](https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/)** — CryptoSlate · 2026-12-07 · `Bitcoin` `DeFi`
+  Under standard classical methods, Bitcoin’s curve takes an estimated trillion trillion times as much work as the site’s 96-bit test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure](https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/)** — CryptoSlate · 2026-12-07 · `Bitcoin`
+  Australia’s Monday-night rate decision gives traders a chance to see how closely BlackRock’s IBIT can track Bitcoin during the new session. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Ethereum Foundation Warns Against Relying on BN254](https://thedefiant.io/news/security/ethereum-foundation-warns-against-relying-on-bn254)** — The Defiant · 2026-12-07 · `Ethereum` `Layer 2` `Web3`
+  The Foundation said ordinary Ethereum wallets are unaffected but asked rollups and bridges that use BN254 proofs to review their safeguards.
+- **[Tornado Cash Sees $44 Million Net Outflow After Warning](https://thedefiant.io/news/security/tornado-cash-sees-44-million-net-outflow-after-warning)** — The Defiant · 2026-12-07 · `Ethereum`
+  Net withdrawals were equivalent to nearly a tenth of what the Ethereum pools held before the Ethereum Foundation’s warning. The pool contracts can’t be upgraded.
+- **[Aave Launches Gated GHO Stability Module on Avalanche](https://thedefiant.io/news/defi/aave-launches-gated-gho-stability-module-on-avalanche)** — The Defiant · 2026-12-07 · `DeFi` `Altcoins` `Web3`
+  Approved wallets can swap GHO for Aave V4 deposit receipts without withdrawing USAT. The module launched with a 25 million GHO draw limit.
+- **[Aave V3 Rolls Out Borrowing Speed Limits on Arbitrum](https://thedefiant.io/news/defi/aave-v3-rolls-out-borrowing-speed-limits-on-arbitrum)** — The Defiant · 2026-12-07 · `DeFi` `Layer 2`
+  Six assets now have timed borrowing buffers designed to give Aave’s emergency guardian more time to respond to a sudden liquidity drain.
+- **[Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking](https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/)** — NewsBTC · 2026-12-07 · `Ethereum` `DeFi`
+  Bitmine is approaching its target of owning 5% of Ethereum’s supply. Its projected annual staking revenue has climbed to $259 million despite falling ETH prices.
+- **[USDC Could Soon Back Crypto Futures Trades at ICE](https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/)** — NewsBTC · 2026-12-07 · `Stablecoins` `Markets`
+  ICE Futures U.S. wants brokers to accept USDC as margin collateral. The proposed rule could change how crypto futures traders move money and manage trading capital.
