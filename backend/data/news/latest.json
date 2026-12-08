@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "headline": "Radar cripto",
   "insight": "Titulares recientes de medios cripto, agrupados por tema. Resumen con IA no disponible.",
   "items": [
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -18,139 +18,206 @@
       ]
     },
     {
-      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
       "source": "CoinDesk",
-      "date": "2026-12-07",
-      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+      "date": "2026-12-08",
+      "url": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
       "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f69527e09da1d55af841386d4d037d51290886d5-3849x2165.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/7fcf45ca08c1012870122e9a5782cfab1aaf581a-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "DeFi"
+      ]
+    },
+    {
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "source": "CoinDesk",
+      "date": "2026-12-08",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/0680a021b6e0fd5f207f9491281e743f0705fb2a-5736x3824.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Markets"
+      ]
+    },
+    {
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+      "source": "CoinDesk",
+      "date": "2026-12-08",
+      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/315d7880b9d3cd80326330a099b0be29c124acac-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+      "source": "CoinDesk",
+      "date": "2026-12-08",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/3cf74315d4d64c204acb83f6a0253f21e4f0789b-2411x2483.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "tags": [
         "Regulation"
       ]
     },
     {
-      "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-      "source": "CoinDesk",
-      "date": "2026-12-07",
-      "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a559a04762a81dea8a49e287709fbec6a41d047-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "source": "Cointelegraph",
+      "date": "2026-12-08",
+      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png",
       "tags": [
         "Crypto"
       ]
     },
     {
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "source": "CoinDesk",
-      "date": "2026-12-07",
-      "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/62ca7cc2ba0bfa227496ccb64259e5ff6a98b4bd-1080x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "source": "Cointelegraph",
+      "date": "2026-12-08",
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
       "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-      "source": "CoinDesk",
-      "date": "2026-12-07",
-      "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a62f0e6001c109f0895754fdc6b5c7262288e2a-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "tags": [
-        "Stablecoins",
+        "Bitcoin",
+        "DeFi",
         "Markets"
       ]
     },
     {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
       "source": "Cointelegraph",
-      "date": "2026-12-07",
-      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png",
+      "date": "2026-12-08",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
       "tags": [
-        "Bitcoin",
-        "Security"
+        "Regulation"
       ]
     },
     {
-      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-      "source": "Cointelegraph",
-      "date": "2026-12-07",
-      "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
+      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "source": "Decrypt",
+      "date": "2026-12-08",
+      "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+      "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg",
       "tags": [
-        "Exchanges",
+        "Bitcoin",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+      "source": "Decrypt",
+      "date": "2026-12-08",
+      "url": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+      "summary": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/microsoft-decrypt-style-01-gID_7.png",
+      "tags": [
+        "Web3",
         "AI"
       ]
     },
     {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "source": "Cointelegraph",
-      "date": "2026-12-07",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "source": "Decrypt",
+      "date": "2026-12-08",
+      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png",
+      "tags": [
+        "Bitcoin",
+        "Ethereum"
+      ]
+    },
+    {
+      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+      "source": "Decrypt",
+      "date": "2026-12-08",
+      "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+      "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg",
       "tags": [
         "Bitcoin"
       ]
     },
     {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "source": "Decrypt",
-      "date": "2026-12-07",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Hacker1-gID_7.png",
-      "tags": [
-        "Bitcoin",
-        "Security"
-      ]
-    },
-    {
-      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-      "source": "Decrypt",
-      "date": "2026-12-07",
-      "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-      "summary": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png",
+      "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "source": "The Block",
+      "date": "2026-12-08",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+      "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249797203-1.jpg",
       "tags": [
         "Crypto"
       ]
     },
     {
-      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-      "source": "Decrypt",
-      "date": "2026-12-07",
-      "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-      "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/elon-musk-decrypt-style-03-gID_7.jpg",
+      "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+      "source": "The Block",
+      "date": "2026-12-08",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+      "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382777-scaled.jpg",
       "tags": [
-        "Bitcoin",
+        "Altcoins"
+      ]
+    },
+    {
+      "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+      "source": "The Block",
+      "date": "2026-12-08",
+      "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+      "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2217420925.jpg",
+      "tags": [
+        "Altcoins",
         "Markets"
       ]
     },
     {
-      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-      "source": "Decrypt",
-      "date": "2026-12-07",
-      "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-      "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/BlackRock-Larry-Fink-decrypt-style-02-gID_7.png",
+      "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+      "source": "The Block",
+      "date": "2026-12-08",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+      "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
       "tags": [
-        "Bitcoin",
-        "Exchanges"
+        "Regulation"
       ]
     },
     {
-      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-      "source": "The Block",
-      "date": "2026-12-07",
-      "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-      "summary": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1397377530.jpg",
+      "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-08",
+      "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+      "summary": "Bitcoin Magazine SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks The SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections. This post SEC Proposes Rules Letting Broker…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Proposes-Rules-Letting-Broker-Dealers-Custody-Bitcoin-Alongside-Stocks.jpg",
+      "tags": [
+        "Bitcoin",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-08",
+      "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+      "summary": "Bitcoin Magazine Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets The Labor Department finalized a rule easing 401(k) access to cryptocurrency and private assets, protecting fiduciaries who follow a rigorous investment-selection process…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Labor-Department-Finalizes-401k-Rule-Clearing-Path-for-Bitcoin-Crypto-and-Private-Assets.jpg",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-08",
+      "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+      "summary": "Bitcoin Magazine Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run Empery Digital (EMPD) sold the last of its bitcoin during the week ended Dec. 4 to fund an AI data center investment, the company said in an SEC filing on Monday, e…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Empery-Digital-EMPD-Sells-Its-Last-Bitcoin-to-Fund-AI-Data-Center-Ending-17-Month-Treasury-Run.jpg",
       "tags": [
         "Bitcoin",
         "Regulation",
@@ -158,202 +225,134 @@
       ]
     },
     {
-      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-      "source": "The Block",
-      "date": "2026-12-07",
-      "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-      "summary": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amjith-s-BjmcuPtXWR0-unsplash-scaled.jpg",
+      "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-08",
+      "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
+      "summary": "Bitcoin Magazine Block&#8217;s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner Bitkey, the bitcoin hardware wallet built by Block (XYZ), said Monday that an attacker gained access to customer order data tied to 8,708 email addresses through Aft…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Blocks-Bitkey-Wallet-Says-Attacker-Reached-8708-Customer-Emails-Through-Shipping-Partner.jpg",
+      "tags": [
+        "Bitcoin",
+        "Security",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Japanese investors sold a net ¥728 billion of foreign bonds in 10 days, then switched to buying",
+      "source": "CryptoSlate",
+      "date": "2026-12-08",
+      "url": "https://cryptoslate.com/japanese-investors-sold-a-net-%c2%a5728-billion-of-foreign-bonds-in-10-days-then-switched-to-buying/",
+      "summary": "Deposit-taking institutions led November’s sales as Bitcoin traders with unhedged yen loans face a Dec. 17–18 test for repayment costs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/yen-bitcoin-borrowing-tension.webp",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
+      "source": "CryptoSlate",
+      "date": "2026-12-08",
+      "url": "https://cryptoslate.com/mathematician-claims-a-claude-assisted-proof-of-the-abc-conjecture/",
+      "summary": "Levent Alpöge says Claude helped with new number theory results, and the public files leave the proofs as placeholders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/claude-proof-empty-frame.webp",
+      "tags": [
+        "Crypto"
+      ]
+    },
+    {
+      "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
+      "source": "CryptoSlate",
+      "date": "2026-12-08",
+      "url": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
+      "summary": "The design adds a SHRINCS-based route that could keep coins spendable if the network later disables P-521-only signing. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-backup-hatch.webp",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+      "source": "CryptoSlate",
+      "date": "2026-12-08",
+      "url": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
+      "summary": "Farside’s Dec. 7 tally showed withdrawals at BlackRock and Morgan Stanley, with Invesco’s BTCO still pending. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/fidelity-bitcoin-inflow-spillway.webp",
+      "tags": [
+        "Bitcoin",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "SEC Official Focuses on Who Controls DeFi Lending Pools",
+      "source": "The Defiant",
+      "date": "2026-12-08",
+      "url": "https://thedefiant.io/news/regulation/sec-official-focuses-on-who-controls-defi-lending-pools",
+      "summary": "Sebastian Gomez Abero questioned whether pools no one can change or direct create investment contracts. His remarks are not SEC guidance.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/b892a4a78ae8db867ff94fe3fee60132bf3116c9-2048x1152.webp?fm=webp&q=85",
       "tags": [
         "DeFi",
-        "Altcoins"
+        "Regulation"
       ]
     },
     {
-      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "source": "The Block",
-      "date": "2026-12-07",
-      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
-      "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/vitaly-gariev-ULh4MH-VxwI-unsplash-scaled.jpg",
+      "title": "Aave V4’s Locked Value Rises 32% Since September",
+      "source": "The Defiant",
+      "date": "2026-12-08",
+      "url": "https://thedefiant.io/news/defi/aave-v4-s-locked-value-rises-32-since-september",
+      "summary": "Ethereum accounts for about three-quarters of V4’s locked value on DefiLlama, which tracks far more protocol revenue for Aave’s older V3.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d6aead37cddbc8daf037957c15d5415d946af805-2048x1152.webp?fm=webp&q=85",
       "tags": [
+        "Ethereum",
+        "DeFi",
         "Web3"
       ]
     },
     {
-      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "source": "The Block",
-      "date": "2026-12-07",
-      "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-      "summary": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/vasilis-chatzopoulos-hJobgJajpeE-unsplash-scaled-e1796659965269.jpg",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-07",
-      "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-      "summary": "Bitcoin Magazine Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exp…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Binance-Moves-15-Billion-in-Bitcoin-to-Quantum-Safe-Addresses-as-CZ-Says-He-Kept-Buying.jpg",
-      "tags": [
-        "Bitcoin",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-07",
-      "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
-      "summary": "Bitcoin Magazine The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde From The Quantum Issue: Hourglass, a response to proposals to freeze Satoshi-era bitcoin to prevent quantum-theft. This post The Quantum Issue: Hourglass, A Radical Post-Qu…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.40.22-AM.png",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-07",
-      "url": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
-      "summary": "Bitcoin Magazine Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin Tesla (TSLA) said Monday that talks to merge with SpaceX have ended after the two companies&#8217; special committees could not agree on terms, including valuation, closing the…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Tesla-TSLA-Calls-Off-SpaceX-SPCX-Merger-as-Musk-Spends-Weekend-Defending-Bitcoin.jpg",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-07",
-      "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
-      "summary": "Bitcoin Magazine BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures The Bitcoin Security Consortium, whose nine members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said Monday it will fund, review and test the post-quantu…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/BlackRock-Coinbase-Strategy-Back-Developer-Push-for-Post-Quantum-Bitcoin-Signatures.jpg",
-      "tags": [
-        "Bitcoin",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
-      "source": "CryptoSlate",
-      "date": "2026-12-07",
-      "url": "https://cryptoslate.com/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo/",
-      "summary": "Two challenges to proposed Yes outcomes preceded a clarification on which wallet records can count toward the year-end contract. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/satoshi-wallet-label.webp",
-      "tags": [
-        "Bitcoin",
-        "Web3"
-      ]
-    },
-    {
-      "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
-      "source": "CryptoSlate",
-      "date": "2026-12-07",
-      "url": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
-      "summary": "Bitcoin rebounded toward $48,000 on Monday after falling below $41,000 over the weekend, but the recovery has yet to show convincing evidence that buyers are returning. The weekend crash marked Bitcoin&#039;s lowest level since January 2024, as concerns about advances in artific…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-high-wire-test-1.webp",
+      "title": "Bitcoin Futures Open Interest Above Pre-Crash Level in BTC",
+      "source": "The Defiant",
+      "date": "2026-12-08",
+      "url": "https://thedefiant.io/news/markets/bitcoin-futures-open-interest-above-pre-crash-level-in-btc",
+      "summary": "Glassnode’s BTC-based measure was about 9% above its pre-crash baseline near day four, versus a median 16% drop in the six earlier crashes it studied.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e0578a575bbc8262d82c2a28ba45122dfd0f583f-2048x1152.webp?fm=webp&q=85",
       "tags": [
         "Bitcoin",
         "Markets"
       ]
     },
     {
-      "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
-      "source": "CryptoSlate",
-      "date": "2026-12-07",
-      "url": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
-      "summary": "Under standard classical methods, Bitcoin’s curve takes an estimated trillion trillion times as much work as the site’s 96-bit test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ecdlp-cover.webp",
+      "title": "Local Stablecoins Are Next: Ripio CEO on Free Ramps, DeFi and On-Chain FX",
+      "source": "The Defiant",
+      "date": "2026-12-08",
+      "url": "https://thedefiant.io/converge/podcast/local-stablecoins-are-next-ripio-ceo-on-free-ramps-defi-and-on-chain-fx",
+      "summary": "Over 99% of stablecoins are pegged to the dollar. So why is one of Latin America's oldest crypto companies putting pesos and reais on-chain? Ripio co-founder and CEO Sebastián Serrano joins Converge to explain wFIAT, a suite of six local-currency stablecoins covering Argentina,…",
+      "image": "https://cdn.thedefiant.io/thumbnail-ripio-converge-jpg-708f5ea6-c797-4be8-b377-4e273d5bdce0.jpg",
       "tags": [
-        "Bitcoin",
-        "DeFi"
+        "DeFi",
+        "Stablecoins",
+        "Web3"
       ]
     },
     {
-      "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
-      "source": "CryptoSlate",
-      "date": "2026-12-07",
-      "url": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
-      "summary": "Australia’s Monday-night rate decision gives traders a chance to see how closely BlackRock’s IBIT can track Bitcoin during the new session. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/nasdaq-trading-gap.webp",
+      "title": "Cloudflare Sets 2027 Quantum Security Target. Can Bitcoin Keep Up?",
+      "source": "NewsBTC",
+      "date": "2026-12-08",
+      "url": "https://www.newsbtc.com/bitcoin-news/cloudflare-quantum-security-bitcoin/",
+      "summary": "Cloudflare has accelerated its quantum security plans by two years, putting Bitcoin’s own upgrade challenges back in focus. Stronger signatures could come at a cost.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/cloudflare-bitcoin-quantum-security-featured-750x422.jpg",
       "tags": [
         "Bitcoin"
       ]
     },
     {
-      "title": "Ethereum Foundation Warns Against Relying on BN254",
-      "source": "The Defiant",
-      "date": "2026-12-07",
-      "url": "https://thedefiant.io/news/security/ethereum-foundation-warns-against-relying-on-bn254",
-      "summary": "The Foundation said ordinary Ethereum wallets are unaffected but asked rollups and bridges that use BN254 proofs to review their safeguards.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7a2e7c3dab15f8ed4b6997e5ebcc1d563e3c0422-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Ethereum",
-        "Layer 2",
-        "Web3"
-      ]
-    },
-    {
-      "title": "Tornado Cash Sees $44 Million Net Outflow After Warning",
-      "source": "The Defiant",
-      "date": "2026-12-07",
-      "url": "https://thedefiant.io/news/security/tornado-cash-sees-44-million-net-outflow-after-warning",
-      "summary": "Net withdrawals were equivalent to nearly a tenth of what the Ethereum pools held before the Ethereum Foundation’s warning. The pool contracts can’t be upgraded.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e49a5e972e7fe6b6afba8a4905dca37c92427cf8-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "Ethereum"
-      ]
-    },
-    {
-      "title": "Aave Launches Gated GHO Stability Module on Avalanche",
-      "source": "The Defiant",
-      "date": "2026-12-07",
-      "url": "https://thedefiant.io/news/defi/aave-launches-gated-gho-stability-module-on-avalanche",
-      "summary": "Approved wallets can swap GHO for Aave V4 deposit receipts without withdrawing USAT. The module launched with a 25 million GHO draw limit.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f2c8a06dd3a1c0d4990febb5036ca48633ade7a1-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "DeFi",
-        "Altcoins",
-        "Web3"
-      ]
-    },
-    {
-      "title": "Aave V3 Rolls Out Borrowing Speed Limits on Arbitrum",
-      "source": "The Defiant",
-      "date": "2026-12-07",
-      "url": "https://thedefiant.io/news/defi/aave-v3-rolls-out-borrowing-speed-limits-on-arbitrum",
-      "summary": "Six assets now have timed borrowing buffers designed to give Aave’s emergency guardian more time to respond to a sudden liquidity drain.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/2075f519bd67b5159e45004f9e4c94bb324388bf-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "DeFi",
-        "Layer 2"
-      ]
-    },
-    {
-      "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
+      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
       "source": "NewsBTC",
-      "date": "2026-12-07",
-      "url": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
-      "summary": "Bitmine is approaching its target of owning 5% of Ethereum’s supply. Its projected annual staking revenue has climbed to $259 million despite falling ETH prices.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitmine-ethereum-staking-featured-750x422.jpg",
+      "date": "2026-12-08",
+      "url": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured-750x422.jpg",
       "tags": [
-        "Ethereum",
-        "DeFi"
-      ]
-    },
-    {
-      "title": "USDC Could Soon Back Crypto Futures Trades at ICE",
-      "source": "NewsBTC",
-      "date": "2026-12-07",
-      "url": "https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/",
-      "summary": "ICE Futures U.S. wants brokers to accept USDC as margin collateral. The proposed rule could change how crypto futures traders move money and manage trading capital.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/ice-usdc-crypto-futures-featured-750x422.jpg",
-      "tags": [
-        "Stablecoins",
+        "Regulation",
+        "Exchanges",
         "Markets"
       ]
     }
