@@ -6,12 +6,13 @@ from starlette.concurrency import run_in_threadpool
 from app.agent.agent import TickResult
 from app.agent.state import AgentState, Decision
 from app.api.deps import AgentDep, CurrentUser, DbSession, MarketDep, QuestsDep, SettingsDep, get_current_user
-from app.api.schemas.bot import ConfigIn, PerpPositionOut, StatusOut, StrategyOut, TradesOut
+from app.api.schemas.bot import ConfigIn, PerformanceOut, PerpPositionOut, StatusOut, StrategyOut, TradesOut
 from app.services import bot_store
 from app.services.exchange import MarketDataError
 from app.services.quests import EVENT_BOT_CONFIG, EVENT_BOT_TICK, EVENT_PERP_MODE
 from app.services.timemachine import TimeMachineError, TimeMachineOut, run_time_machine
 from app.strategies import STRATEGIES, get_strategy
+from app.tools.performance import ClosedTrade, summarize
 
 router = APIRouter()
 
@@ -134,3 +135,20 @@ async def time_machine(agent: AgentDep, market: MarketDep,
         )
     except TimeMachineError as error:
         raise HTTPException(422, str(error)) from error
+
+
+@router.get("/performance", response_model=PerformanceOut)
+def performance(agent: AgentDep, settings: SettingsDep):
+    """Win rate, average R, drawdown and the equity curve since the last reset."""
+    state = agent.state()
+    closed = [ClosedTrade(symbol=t.symbol, pnl=t.pnl, r=t.r) for t in state.portfolio.trades if t.pnl is not None]
+    starting = state.benchmark.starting_equity if state.benchmark else settings.paper_starting_balance
+    stats = summarize(closed, [starting, *(p.equity for p in state.equity_history)])
+    return PerformanceOut(
+        closed=stats.closed, wins=stats.wins, losses=stats.losses, win_rate=stats.win_rate,
+        total_pnl=stats.total_pnl, avg_win=stats.avg_win, avg_loss=stats.avg_loss,
+        profit_factor=stats.profit_factor, avg_r=stats.avg_r, best=stats.best, worst=stats.worst,
+        streak=stats.streak, max_drawdown=stats.max_drawdown,
+        by_symbol={k: {"trades": v.trades, "wins": v.wins, "pnl": v.pnl} for k, v in stats.by_symbol.items()},
+        starting_equity=starting, equity=state.equity_history,
+    )

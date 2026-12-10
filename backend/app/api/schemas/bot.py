@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 
-from app.agent.state import AgentConfig, Benchmark, Decision, Market, Portfolio, Side, Trade
+from app.agent.state import AgentConfig, Benchmark, Decision, EquityPoint, Market, Portfolio, Side, Trade
 
 
 class PerpPositionOut(BaseModel):
@@ -68,3 +68,30 @@ class StrategyOut(BaseModel):
 class TradesOut(BaseModel):
     trades: list[Trade]
     total: int
+
+
+class SymbolStatsOut(BaseModel):
+    trades: int
+    wins: int
+    pnl: float
+
+
+class PerformanceOut(BaseModel):
+    """The bot's record so far: closed trades and the equity curve."""
+
+    closed: int
+    wins: int
+    losses: int
+    win_rate: float | None
+    total_pnl: float
+    avg_win: float | None
+    avg_loss: float | None
+    profit_factor: float | None
+    avg_r: float | None
+    best: float | None
+    worst: float | None
+    streak: int
+    max_drawdown: float
+    by_symbol: dict[str, SymbolStatsOut]
+    starting_equity: float
+    equity: list[EquityPoint]
