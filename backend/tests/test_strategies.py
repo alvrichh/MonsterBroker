@@ -85,3 +85,12 @@ def test_macd_cross_buys_when_the_line_turns_up():
     assert signal.action == Action.BUY and signal.indicators["macd_hist"] > 0
     assert MacdCross().evaluate("BTC/USDT", closes[:60]).action == Action.HOLD
     assert MacdCross().evaluate("BTC/USDT", closes[:10]).action == Action.HOLD  # not enough candles
+
+
+def test_donchian_breakout_buys_strength_and_sells_weakness():
+    from app.strategies.donchian_breakout import DonchianBreakout
+
+    flat = [100.0 + (i % 3) for i in range(30)]  # 100..102
+    assert DonchianBreakout().evaluate("BTC/USDT", flat).action == Action.HOLD
+    assert DonchianBreakout().evaluate("BTC/USDT", [*flat, 103.0]).action == Action.BUY
+    assert DonchianBreakout().evaluate("BTC/USDT", [*flat, 99.0]).action == Action.SELL
