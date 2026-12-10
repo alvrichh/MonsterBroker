@@ -43,7 +43,10 @@ cd frontend && npm run build
   `code`.
 - Backend: pydantic v2 para todo lo que cruza la API; funciones puras en
   `tools/` y `strategies/` (listas de floats, sin pandas) para que se testeen
-  sin red. Estado del agente en JSON (`data/paper/state.json`).
+  sin red. Estado del agente en JSON (`data/paper/state.json`), con copia en
+  la tabla `bot_state` que se restaura al arrancar (el disco de Render es
+  efímero). Con `BOT_AUTO_TICK=true` y `config.auto`, `bot_runner` da una
+  pasada por vela cerrada; la Action `bot-heartbeat.yml` solo despierta la API.
 - Frontend: tokens en `src/styles/partials/_tokens.scss` (tema claro/oscuro
   vía `data-theme` en `<html>`, aplicado antes del primer paint desde
   `index.html`). `localStorage` solo a través de `src/lib/storage.js`.
