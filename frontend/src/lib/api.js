@@ -93,6 +93,7 @@ export const api = {
     trades: (limit = 50) => request('/bot/trades', { params: { limit } }),
     timeMachine: (params) => request('/bot/timemachine', { params }),
     performance: () => request('/bot/performance'),
+    backtest: (symbol) => request('/bot/backtest', { params: { symbol } }),
   },
 
   news: {

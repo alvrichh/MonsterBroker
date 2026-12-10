@@ -458,3 +458,34 @@
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
+
+.bt__controls .field {
+  flex: 0 1 220px;
+}
+
+.bt__table td,
+.bt__table th {
+  white-space: nowrap;
+}
+
+.bt__spark {
+  display: block;
+  width: 120px;
+  height: 28px;
+
+  polyline {
+    fill: none;
+    stroke: var(--ink-soft);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+.bt__row--current td {
+  background: var(--accent-wash);
+}
+
+.bt__badge {
+  margin-left: 8px;
+}

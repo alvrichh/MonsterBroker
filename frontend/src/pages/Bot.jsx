@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import Backtest from '../components/Backtest.jsx';
 import BotVsHodl from '../components/BotVsHodl.jsx';
 import Notice from '../components/Notice.jsx';
 import Performance from '../components/Performance.jsx';
@@ -348,6 +349,7 @@ export default function Bot() {
             </section>
           </div>
 
+          <Backtest symbols={s.config.symbols} current={s.config.strategy} />
           <TimeMachine symbols={s.config.symbols} timeframe={s.config.timeframe} />
 
           <section className="card">

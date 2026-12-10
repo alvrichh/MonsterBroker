@@ -637,5 +637,17 @@
   "perf.noCurve": "La curva aparece cuando el bot lleve al menos dos pasadas.",
   "perf.chartLabel": "Patrimonio del bot ({bot}) frente a comprar y mantener ({hold}) desde el inicio",
   "perf.chartNote": "Ambas líneas en USDT; la línea de puntos es el patrimonio inicial ({start}).",
+  "bt.title": "Backtest de estrategias",
+  "bt.lead": "Todas las estrategias sobre las últimas velas de una moneda, con los stops y el tamaño que el bot tiene configurados ahora. Es historia, no un pronóstico.",
+  "bt.run": "Probar estrategias",
+  "bt.running": "Probando…",
+  "bt.summary": "{symbol}: {candles} velas de {timeframe}, del {from} al {to}. Comprar y mantener en ese tramo: {hold}.",
+  "bt.return": "Rentabilidad",
+  "bt.vsHold": "Frente a mantener",
+  "bt.curve": "Curva",
+  "bt.trades": "Operaciones",
+  "bt.inUse": "en uso",
+  "bt.on": "activado",
+  "bt.fine": "Stop {stop}, objetivo {target}, stop dinámico {trailing}, comisión {fee} % por lado. Con velas de contado: sin funding, liquidaciones ni deslizamiento, y un resultado pasado no garantiza el siguiente.",
   "perf.hold": "Comprar y mantener"
 }

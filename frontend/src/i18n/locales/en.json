@@ -637,5 +637,17 @@
   "perf.noCurve": "The curve shows up once the bot has made at least two passes.",
   "perf.chartLabel": "Bot equity ({bot}) against buying and holding ({hold}) since the start",
   "perf.chartNote": "Both lines in USDT; the dotted line is the starting equity ({start}).",
+  "bt.title": "Strategy backtest",
+  "bt.lead": "Every strategy over the last candles of one coin, with the stops and sizing the bot is set to right now. History, not a forecast.",
+  "bt.run": "Test strategies",
+  "bt.running": "Testing…",
+  "bt.summary": "{symbol}: {candles} {timeframe} candles, {from} to {to}. Buying and holding over that stretch: {hold}.",
+  "bt.return": "Return",
+  "bt.vsHold": "Against holding",
+  "bt.curve": "Curve",
+  "bt.trades": "Trades",
+  "bt.inUse": "in use",
+  "bt.on": "on",
+  "bt.fine": "Stop {stop}, target {target}, trailing stop {trailing}, {fee} % fee per side. On spot candles: no funding, liquidations or slippage, and a past result does not guarantee the next one.",
   "perf.hold": "Buy and hold"
 }
