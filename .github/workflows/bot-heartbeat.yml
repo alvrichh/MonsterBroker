@@ -1,0 +1,26 @@
+name: Bot heartbeat
+
+# The API sleeps on the free host when nobody visits, and a sleeping bot
+# doesn't trade. This wakes it a couple of minutes after every hourly candle
+# closes; once awake, the bot's own runner sees the closed candle and ticks.
+# It only makes a GET to the public health endpoint: no secrets, no commits.
+on:
+  schedule:
+    - cron: "2 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: bot-heartbeat
+  cancel-in-progress: true
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Wake the API
+        run: |
+          curl --silent --show-error --fail --retry 6 --retry-delay 20 --retry-all-errors --max-time 60 \
+            https://monsterbroker-api.onrender.com/api/health
