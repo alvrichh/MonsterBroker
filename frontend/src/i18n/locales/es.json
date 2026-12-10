@@ -617,6 +617,7 @@
   "tm.fine": "Simulación con las últimas {candles} velas de la moneda, no una predicción: el futuro puede hacer cosas que esas velas nunca hicieron. {replays} repeticiones, semilla {seed} (misma semilla, mismos números). Método portado de",
   "tm.fanLabel": "Abanico de precios simulados con el stop y el objetivo",
 
+  "bot.trailing": "Stop dinámico: sigue al precio a la misma distancia y nunca retrocede",
   "perf.title": "Rendimiento",
   "perf.lead": "Lo que el bot lleva hecho desde el último reinicio: su patrimonio frente a comprar y mantener, y el balance de sus operaciones cerradas.",
   "perf.closed": "Operaciones cerradas",

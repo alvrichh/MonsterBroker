@@ -617,6 +617,7 @@
   "tm.fine": "A simulation from the coin's last {candles} candles, not a prediction: the future can do things those candles never did. {replays} replays, seed {seed} (same seed, same numbers). Method ported from",
   "tm.fanLabel": "Fan of simulated prices with the stop and the target",
 
+  "bot.trailing": "Trailing stop: follows the price at the same distance and never moves back",
   "perf.title": "Performance",
   "perf.lead": "What the bot has done since the last reset: its equity against buying and holding, and what its closed trades add up to.",
   "perf.closed": "Closed trades",

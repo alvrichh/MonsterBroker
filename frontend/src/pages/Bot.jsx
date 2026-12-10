@@ -232,6 +232,10 @@ export default function Bot() {
                           format={asFinePercent}
                           onChange={(v) => setForm({ ...form, risk_per_trade: v })}
                         />
+                        <label className="check">
+                          <input type="checkbox" checked={Boolean(form.trailing_stop)} onChange={(e) => setForm({ ...form, trailing_stop: e.target.checked })} />
+                          <span>{t('bot.trailing')}</span>
+                        </label>
                       </>
                     )}
                     <RangeField
