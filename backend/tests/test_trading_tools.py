@@ -313,6 +313,32 @@ def test_bot_state_survives_a_wiped_disk(client, tmp_path):
     assert (agent.state().ticks, agent.state().portfolio.cash) == (7, 1234.5)
 
 
+# ------------------------------------------------- runner, trailing, catch-up
+
+
+def test_runner_is_due_once_per_candle():
+    from app.services.bot_runner import is_due
+
+    hour = 3_600_000
+    config = AgentConfig(symbols=["BTC/USDT"], timeframe="1h")
+    state = AgentState(config=config, portfolio=Portfolio(cash=1000.0))
+    now = 500_000 * hour + 60_000  # a minute into a candle
+    assert is_due(state, now)  # never ticked
+
+    state.last_tick = "2027-01-15T08:00:30+00:00"  # 30 s into candle 500_000
+    assert not is_due(state, now)  # same candle
+    assert is_due(state, now + hour)  # the next one closed
+    assert not is_due(state, now + hour - 55_000)  # 5 s after the close: too early
+    state.config.auto = False
+    assert not is_due(state, now + hour)
+
+
+def test_runner_times_are_consistent():
+    from datetime import datetime
+
+    assert int(datetime.fromisoformat("2027-01-15T08:00:30+00:00").timestamp() * 1000) // 3_600_000 == 500_000
+
+
 class TimedMarket:
     """Hourly candles ending at the current hour, one unit either side of the close."""
 

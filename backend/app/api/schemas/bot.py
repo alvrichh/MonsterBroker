@@ -56,6 +56,7 @@ class ConfigIn(BaseModel):
     daily_loss_limit: float | None = Field(None, ge=0.0, le=0.5)
     max_entries_per_day: int | None = Field(None, ge=0, le=100)
     trailing_stop: bool | None = None
+    auto: bool | None = None
 
 
 class StrategyOut(BaseModel):

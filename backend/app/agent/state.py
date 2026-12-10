@@ -137,6 +137,7 @@ class AgentConfig(BaseModel):
     daily_loss_limit: float = Field(0.0, ge=0.0, le=0.5)  # 0 = off; no new entries past this drawdown in a UTC day
     max_entries_per_day: int = Field(0, ge=0, le=100)  # 0 = off
     trailing_stop: bool = False  # the stop follows the price at its first distance, never back
+    auto: bool = True  # tick by itself once per candle while the API is up (app/services/bot_runner.py)
 
 
 class DayMark(BaseModel):

@@ -61,6 +61,8 @@ class Settings(BaseSettings):
 
     # News radar
     news_auto_refresh: bool = False
+    # Run the per-candle loop (app/services/bot_runner.py). The bot's own config.auto gates each tick.
+    bot_auto_tick: bool = True
     news_refresh_minutes: int = 60
 
     # Auth. ADMIN_EMAILS: whoever registers with one of these becomes admin.

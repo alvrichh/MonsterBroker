@@ -1,5 +1,6 @@
 """MonsterBroker API entry point: `uvicorn main:app --reload`."""
 
+import asyncio
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -29,6 +30,11 @@ async def lifespan(app: FastAPI):
     agent = get_agent(settings)
     if await bot_store.restore(agent):
         log.info("bot state restored from the database")
+    runner = None
+    if settings.bot_auto_tick:
+        from app.services.bot_runner import run_forever
+
+        runner = asyncio.create_task(run_forever(agent))
     if settings.jwt_secret.startswith("change-me") or len(settings.jwt_secret.encode()) < 32:
         log.warning("JWT_SECRET is the example value or shorter than 32 bytes; set a real one before exposing this")
 
@@ -38,6 +44,8 @@ async def lifespan(app: FastAPI):
 
     yield
 
+    if runner:
+        runner.cancel()
     if scheduler:
         scheduler.shutdown(wait=False)
     await get_market_service().close()

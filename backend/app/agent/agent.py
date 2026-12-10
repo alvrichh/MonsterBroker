@@ -2,7 +2,8 @@
 
 One tick: for every configured symbol, fetch candles, ask the strategy for
 a signal, optionally let Claude veto it, execute, remember. Ticks run on
-demand (POST /api/bot/tick); nothing runs unattended by default.
+demand (POST /api/bot/tick) and, with config.auto, once per candle from
+app/services/bot_runner.py. Always paper.
 
 Two markets. Spot: BUY opens a holding, SELL closes it. Perpetuals: BUY
 opens a long, SELL opens a short (or closes a long); an opposite signal
@@ -19,6 +20,7 @@ through a stop still takes it at the stop's price.
 
 from __future__ import annotations
 
+import asyncio
 from dataclasses import replace
 from datetime import datetime
 from typing import Protocol
@@ -102,6 +104,7 @@ class TradingAgent:
         self.reviewer = reviewer
         self.futures = futures
         self.perp_executor = perp_executor or PerpExecutor()
+        self._lock = asyncio.Lock()  # one tick at a time: the button and the runner share the state
 
     # ---------------------------------------------------------------- state
 
@@ -123,6 +126,10 @@ class TradingAgent:
     # ----------------------------------------------------------------- tick
 
     async def tick(self) -> TickResult:
+        async with self._lock:
+            return await self._tick()
+
+    async def _tick(self) -> TickResult:
         state = self.memory.load()
         strategy = get_strategy(state.config.strategy)
         result = TickResult(time=now_iso(), decisions=[], trades=[], equity=0.0)
