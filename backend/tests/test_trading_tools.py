@@ -371,3 +371,12 @@ async def test_trailing_stop_follows_the_price_up_and_never_back(tmp_path):
     market.closes = GOLDEN + [104.0, 103.5]  # a small step back, low still above the stop
     await agent.tick()
     assert agent.state().portfolio.positions["BTC/USDT"].stop == pytest.approx(raised)
+
+
+@pytest.mark.asyncio
+async def test_equity_curve_gets_a_point_per_tick(tmp_path):
+    agent = agent_with(tmp_path, RangedMarket(GOLDEN))
+    await agent.tick()
+    history = agent.state().equity_history
+    assert len(history) == 1 and history[0].equity == pytest.approx(1000.0)
+    assert history[0].benchmark == pytest.approx(1000.0)  # BTC is the benchmark and just started

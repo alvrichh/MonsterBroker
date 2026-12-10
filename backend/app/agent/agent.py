@@ -38,11 +38,24 @@ from app.utils.logger import get_logger
 
 from .executor import Executor, PerpExecutor, liquidation_price
 from .memory import Memory
-from .state import AgentConfig, AgentState, Benchmark, DayMark, Decision, Market, Portfolio, Side, Trade
+from .state import (
+    AgentConfig,
+    AgentState,
+    Benchmark,
+    DayMark,
+    Decision,
+    EquityPoint,
+    Market,
+    Portfolio,
+    Side,
+    Trade,
+)
 
 log = get_logger(__name__)
 
 CANDLES_PER_TICK = 300  # enough for the slowest strategy (EMA 200) and to catch up after days asleep
+MAX_EQUITY_POINTS = 3000
+EQUITY_POINT_GAP = 300  # seconds; ticks closer than this overwrite the last point
 BENCHMARK_SYMBOL = "BTC/USDT"  # the "just buy bitcoin and hold" yardstick
 MAX_FUNDING_HOURS = 24 * 7  # a bot left alone for a month doesn't get a month of funding in one tick
 ATR_PERIOD = 14
@@ -178,6 +191,7 @@ class TradingAgent:
         result.equity = state.portfolio.equity(state.last_prices)
         if state.benchmark is None:
             await self._start_benchmark(state, result, equity_before)
+        await self._record_equity(state, result)
         self.memory.save(state)
         return result
 
@@ -437,6 +451,31 @@ class TradingAgent:
             price = candles[-1].close
         state.benchmark = Benchmark(symbol=BENCHMARK_SYMBOL, started_at=result.time,
                                     start_price=price, starting_equity=equity)
+
+    async def _record_equity(self, state: AgentState, result: TickResult) -> None:
+        """One point of the equity curve per tick, with what holding the
+        benchmark would be worth beside it. Ticks minutes apart overwrite the
+        last point, so hammering the button doesn't flood the curve."""
+        held = None
+        if state.benchmark and state.benchmark.start_price > 0:
+            price = state.last_prices.get(BENCHMARK_SYMBOL) if BENCHMARK_SYMBOL in state.config.symbols else None
+            if price is None:
+                try:
+                    candles = await self.market.ohlcv(BENCHMARK_SYMBOL, state.config.timeframe, limit=1)
+                    price = candles[-1].close if candles else None
+                except MarketDataError:
+                    price = None
+            if price:
+                held = state.benchmark.starting_equity * price / state.benchmark.start_price
+        point = EquityPoint(time=result.time, equity=result.equity, benchmark=held)
+        history = state.equity_history
+        last = self._ms_of(history[-1].time) if history else None
+        now = self._ms_of(result.time) or 0
+        if last is not None and now - last < EQUITY_POINT_GAP * 1000 and len(history) > 1:
+            history[-1] = point
+        else:
+            history.append(point)
+        del history[:-MAX_EQUITY_POINTS]
 
     # --------------------------------------------------------------- review
 

@@ -146,6 +146,12 @@ class DayMark(BaseModel):
     equity: float
 
 
+class EquityPoint(BaseModel):
+    time: str
+    equity: float
+    benchmark: float | None = None  # what holding the benchmark would be worth at that moment
+
+
 class AgentState(BaseModel):
     mode: str = "paper"
     config: AgentConfig
@@ -156,3 +162,4 @@ class AgentState(BaseModel):
     last_prices: dict[str, float] = Field(default_factory=dict)
     benchmark: Benchmark | None = None
     day_start: DayMark | None = None
+    equity_history: list[EquityPoint] = Field(default_factory=list)
