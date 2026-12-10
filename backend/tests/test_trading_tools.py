@@ -424,3 +424,75 @@ def test_performance_summary():
     assert p.streak == 1 and p.by_symbol["BTC/USDT"].pnl == 40.0 and p.by_symbol["BTC/USDT"].wins == 2
     assert summarize([], []).closed == 0
     assert summarize([ClosedTrade("X", -1.0), ClosedTrade("X", -2.0)], []).streak == -2
+
+
+class Scripted:
+    """A strategy that buys and sells on the candles it is told to."""
+
+    name, min_candles = "scripted", 16
+
+    def __init__(self, buys=(), sells=()):
+        self.buys, self.sells = set(buys), set(sells)
+
+    def evaluate(self, symbol, closes):
+        from app.strategies.base import Action, Signal
+
+        i = len(closes) - 1
+        action = Action.BUY if i in self.buys else Action.SELL if i in self.sells else Action.HOLD
+        return Signal(strategy=self.name, symbol=symbol, action=action)
+
+
+def flat_then(path):
+    closes = [100.0] * 20 + path
+    return [c + 1 for c in closes], [c - 1 for c in closes], closes
+
+
+def test_backtest_takes_the_target_and_reports_r():
+    from app.tools.backtest import Rules, backtest
+
+    # ATR is 2 on these candles: stop at 98, target at 104.
+    highs, lows, closes = flat_then([101.0, 102.0, 103.5, 103.0])
+    rules = Rules(stop_atr=1.0, target_r=2.0, risk_per_trade=0.01, trade_fraction=1.0, fee=0.0)
+    result = backtest(Scripted(buys=[19]), highs, lows, closes, rules, "BTC/USDT")
+    p = result.performance
+    assert (p.closed, p.wins) == (1, 1) and p.avg_r == pytest.approx(2.0)
+    assert result.total_return == pytest.approx(0.02)  # 1% risked, 2R won
+    assert result.hold_return == pytest.approx(103.0 / 100.0 - 1)
+
+
+def test_backtest_stop_loses_one_r_and_fees_cost():
+    from app.tools.backtest import Rules, backtest
+
+    highs, lows, closes = flat_then([99.5, 98.5, 99.0])
+    rules = Rules(stop_atr=1.0, target_r=2.0, risk_per_trade=0.01, trade_fraction=1.0, fee=0.0)
+    free = backtest(Scripted(buys=[19]), highs, lows, closes, rules)
+    assert free.total_return == pytest.approx(-0.01) and free.performance.avg_r == pytest.approx(-1.0)
+    rules.fee = 0.001
+    assert backtest(Scripted(buys=[19]), highs, lows, closes, rules).total_return < free.total_return
+
+
+def test_backtest_opposite_signal_closes_and_shorts_flip():
+    from app.tools.backtest import Rules, backtest
+
+    highs, lows, closes = flat_then([101.0, 102.0, 101.0, 100.0, 99.0])
+    rules = Rules(stop_atr=0.0, trade_fraction=0.5, fee=0.0)
+    long_only = backtest(Scripted(buys=[19], sells=[21]), highs, lows, closes, rules)
+    assert long_only.performance.closed == 1
+    assert long_only.final_equity == pytest.approx(1000 + 5 * 2.0)  # 500 / 100 = 5 units, +2 each
+
+    rules.allow_shorts = True
+    flipped = backtest(Scripted(buys=[19], sells=[21]), highs, lows, closes, rules)
+    assert flipped.performance.closed == 2  # the long, then the short closed at the end
+    assert flipped.final_equity > long_only.final_equity  # the short rode 102 down to 99
+
+
+def test_backtest_runs_every_real_strategy():
+    from app.strategies import STRATEGIES
+    from app.tools.backtest import Rules, backtest
+
+    candles = wavy_candles(600)
+    highs, lows, closes = [c.high for c in candles], [c.low for c in candles], [c.close for c in candles]
+    for strategy in STRATEGIES.values():
+        result = backtest(strategy, highs, lows, closes, Rules(), "BTC/USDT")
+        assert len(result.equity) == result.candles > 0
+        assert result.final_equity > 0
