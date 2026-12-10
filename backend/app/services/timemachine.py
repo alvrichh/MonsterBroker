@@ -6,7 +6,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel
 
-from app.services.exchange import Candle
+from app.services.exchange import INTERVAL_MS, Candle
 from app.strategies.base import Action, Strategy
 from app.tools.exits import atr, plan_exit
 from app.tools.timemachine import (
@@ -21,8 +21,6 @@ from app.tools.timemachine import (
 )
 
 ATR_PERIOD = 14
-INTERVAL_MS = {"1m": 60_000, "5m": 300_000, "15m": 900_000, "30m": 1_800_000, "1h": 3_600_000,
-               "4h": 14_400_000, "1d": 86_400_000, "1w": 604_800_000}
 
 
 class TimeMachineError(ValueError):

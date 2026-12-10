@@ -18,6 +18,8 @@ log = get_logger(__name__)
 
 BINANCE_API = "https://data-api.binance.vision/api/v3"  # see Settings.binance_spot_url
 TIMEFRAMES = ("1m", "5m", "15m", "30m", "1h", "4h", "1d", "1w")
+INTERVAL_MS = {"1m": 60_000, "5m": 300_000, "15m": 900_000, "30m": 1_800_000, "1h": 3_600_000,
+               "4h": 14_400_000, "1d": 86_400_000, "1w": 604_800_000}
 
 
 class MarketDataError(Exception):
