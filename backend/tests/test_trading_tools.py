@@ -406,3 +406,21 @@ async def test_equity_curve_gets_a_point_per_tick(tmp_path):
     history = agent.state().equity_history
     assert len(history) == 1 and history[0].equity == pytest.approx(1000.0)
     assert history[0].benchmark == pytest.approx(1000.0)  # BTC is the benchmark and just started
+
+
+# ------------------------------------------------- performance and backtest
+
+
+def test_performance_summary():
+    from app.tools.performance import ClosedTrade, max_drawdown, summarize
+
+    assert max_drawdown([100, 120, 90, 130]) == pytest.approx(0.25)
+    trades = [ClosedTrade("BTC/USDT", 30.0, 2.0), ClosedTrade("ETH/USDT", -10.0, -1.0),
+              ClosedTrade("BTC/USDT", -10.0, -1.0), ClosedTrade("BTC/USDT", 20.0, None)]
+    p = summarize(trades, [1000, 1030, 1020, 1010, 1030])
+    assert (p.closed, p.wins, p.losses, p.win_rate) == (4, 2, 2, 0.5)
+    assert p.total_pnl == 30.0 and p.profit_factor == pytest.approx(2.5)
+    assert p.avg_r == pytest.approx(0.0) and (p.best, p.worst) == (30.0, -10.0)
+    assert p.streak == 1 and p.by_symbol["BTC/USDT"].pnl == 40.0 and p.by_symbol["BTC/USDT"].wins == 2
+    assert summarize([], []).closed == 0
+    assert summarize([ClosedTrade("X", -1.0), ClosedTrade("X", -2.0)], []).streak == -2
