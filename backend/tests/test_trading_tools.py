@@ -352,3 +352,22 @@ async def test_a_stop_hit_while_asleep_is_taken_at_the_stop(tmp_path):
     sale = result.trades[0]
     assert sale.side == "sell" and sale.price == pytest.approx(stop)
     assert sale.pnl < 0 and sale.r == pytest.approx(-1.0)
+
+
+@pytest.mark.asyncio
+async def test_trailing_stop_follows_the_price_up_and_never_back(tmp_path):
+    market = RangedMarket(GOLDEN)
+    agent = agent_with(tmp_path, market, stop_atr=2.0, target_r=10.0, risk_per_trade=0.002, trailing_stop=True)
+    await agent.tick()
+    first = agent.state().portfolio.positions["BTC/USDT"]
+    distance = 101.0 - first.stop
+    assert first.trail == pytest.approx(distance)
+
+    market.closes = GOLDEN + [104.0]
+    await agent.tick()
+    raised = agent.state().portfolio.positions["BTC/USDT"].stop
+    assert raised == pytest.approx(104.0 - distance)
+
+    market.closes = GOLDEN + [104.0, 103.5]  # a small step back, low still above the stop
+    await agent.tick()
+    assert agent.state().portfolio.positions["BTC/USDT"].stop == pytest.approx(raised)

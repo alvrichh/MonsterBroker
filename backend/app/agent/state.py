@@ -30,6 +30,7 @@ class Position(BaseModel):
     stop: float | None = None
     target: float | None = None
     entry_bar: int | None = None  # open time (ms) of the candle it filled on
+    trail: float | None = None  # trailing stop: the distance the stop keeps behind the price
     risk_quote: float | None = None  # quote lost if the first stop fills; the "1R" of this trade
 
 
@@ -50,6 +51,7 @@ class PerpPosition(BaseModel):
     stop: float | None = None
     target: float | None = None
     entry_bar: int | None = None  # open time (ms) of the candle it filled on
+    trail: float | None = None  # trailing stop: the distance the stop keeps behind the price
     risk_quote: float | None = None  # quote lost if the first stop fills; the "1R" of this trade
 
     def unrealized_pnl(self, price: float) -> float:
@@ -134,6 +136,7 @@ class AgentConfig(BaseModel):
     risk_per_trade: float = Field(0.01, ge=0.001, le=0.1)
     daily_loss_limit: float = Field(0.0, ge=0.0, le=0.5)  # 0 = off; no new entries past this drawdown in a UTC day
     max_entries_per_day: int = Field(0, ge=0, le=100)  # 0 = off
+    trailing_stop: bool = False  # the stop follows the price at its first distance, never back
 
 
 class DayMark(BaseModel):

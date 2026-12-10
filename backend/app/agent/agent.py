@@ -56,6 +56,7 @@ class EntryPlan(BaseModel):
     target: float | None = None
     budget: float | None = None  # spot: cost; perps: margin
     entry_bar: int | None = None
+    trail: float | None = None
     risk_quote: float | None = None
     blocked: list[str] = Field(default_factory=list)
 
@@ -189,7 +190,7 @@ class TradingAgent:
         position = state.portfolio.positions.get(signal.symbol)
         if trade and signal.action == Action.BUY and position and plan:
             position.stop, position.target, position.entry_bar = plan.stop, plan.target, plan.entry_bar
-            position.risk_quote = plan.risk_quote
+            position.trail, position.risk_quote = plan.trail, plan.risk_quote
         return [trade] if trade else []
 
     def _settle_spot(self, state: AgentState, symbol: str, bars: list[tuple[float, float, float]],
@@ -198,9 +199,11 @@ class TradingAgent:
         position = state.portfolio.positions.get(symbol)
         if not position:
             return
-        for low, high, _close in bars:
+        for low, high, close in bars:
             kind = exit_hit(True, low, high, position.stop, position.target)
             if kind is None:
+                if position.trail and position.stop is not None:
+                    position.stop = max(position.stop, close - position.trail)
                 continue
             fill = position.stop if kind == "stop" else position.target
             reason = self._exit_reason(kind, fill)
@@ -280,6 +283,7 @@ class TradingAgent:
             plan.stop, plan.target = exits.stop, exits.target
             plan.budget = units * price / leverage
             plan.risk_quote = units * exits.risk
+            plan.trail = exits.risk if config.trailing_stop else None
             liquidation = liquidation_price(Side.LONG if long else Side.SHORT, price, leverage) if perp else None
             check = replace(check, loss_at_stop=units * exits.risk, max_loss=max_loss, stop=exits.stop,
                             liquidation=liquidation)
@@ -335,7 +339,7 @@ class TradingAgent:
         self.perp_executor.accrue_funding(state.portfolio, symbol, funding, hours, mark)
         long = position.side == Side.LONG
         liq = position.liquidation_price
-        for low, high, _close in bars:
+        for low, high, close in bars:
             kind = exit_hit(long, low, high, position.stop, position.target) if position.margin > 0 else None
             fill = (position.stop if kind == "stop" else position.target) if kind else None
             if kind and (kind == "target" or (fill > liq if long else fill < liq)):
@@ -362,6 +366,9 @@ class TradingAgent:
                     ))
                     log.warning("liquidated %s %s: margin %.2f lost", position.side, symbol, position.margin)
                 return
+            if position.trail and position.stop is not None:
+                position.stop = max(position.stop, close - position.trail) if long \
+                    else min(position.stop, close + position.trail)
 
     @staticmethod
     def _perp_actionable(state: AgentState, signal: Signal, decision: Decision) -> bool:
@@ -402,7 +409,7 @@ class TradingAgent:
             position = portfolio.perp_positions[signal.symbol]
             if plan:
                 position.stop, position.target, position.entry_bar = plan.stop, plan.target, plan.entry_bar
-                position.risk_quote = plan.risk_quote
+                position.trail, position.risk_quote = plan.trail, plan.risk_quote
         return trades
 
     @staticmethod
