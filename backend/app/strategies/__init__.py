@@ -1,10 +1,11 @@
 """Every strategy the agent can run, by name."""
 
 from .base import Action, Signal, Strategy
+from .macd_cross import MacdCross
 from .rsi_reversion import RsiReversion
 from .sma_cross import SmaCross
 
-STRATEGIES: dict[str, Strategy] = {s.name: s for s in (SmaCross(), RsiReversion())}
+STRATEGIES: dict[str, Strategy] = {s.name: s for s in (SmaCross(), RsiReversion(), MacdCross())}
 
 
 def get_strategy(name: str) -> Strategy:

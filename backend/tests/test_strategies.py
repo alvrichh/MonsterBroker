@@ -72,3 +72,16 @@ def test_paper_executor_ignores_dust():
     buy = Signal(strategy="t", symbol="BTC/USDT", action=Action.BUY, confidence=1.0)
     assert PaperExecutor().execute(portfolio, buy, price=100.0, fraction=0.25) is None
     assert portfolio.cash == 20.0
+
+
+# ------------------------------------------------ macd, breakout, pullback
+
+
+def test_macd_cross_buys_when_the_line_turns_up():
+    from app.strategies.macd_cross import MacdCross
+
+    closes = [100.0 - 0.01 * i * i for i in range(60)] + [67.0, 70.0, 74.0]  # a steepening slide, then a sharp turn
+    signal = MacdCross().evaluate("BTC/USDT", closes)
+    assert signal.action == Action.BUY and signal.indicators["macd_hist"] > 0
+    assert MacdCross().evaluate("BTC/USDT", closes[:60]).action == Action.HOLD
+    assert MacdCross().evaluate("BTC/USDT", closes[:10]).action == Action.HOLD  # not enough candles
