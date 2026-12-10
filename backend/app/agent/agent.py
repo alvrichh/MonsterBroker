@@ -12,7 +12,9 @@ liquidation price wipes the margin.
 Exits and risk, when config.stop_atr > 0: every entry gets a stop and a
 target and is sized to lose risk_per_trade of the equity at the stop; each
 tick first closes what hit its stop or target, and every new entry is checked
-against the limits (app/tools/risk.py) before Claude is even asked.
+against the limits (app/tools/risk.py) before Claude is even asked. Exits are
+looked for on every candle since the last tick, in order, so a bot that slept
+through a stop still takes it at the stop's price.
 """
 
 from __future__ import annotations
@@ -23,7 +25,7 @@ from typing import Protocol
 
 from pydantic import BaseModel, Field
 
-from app.services.exchange import Candle, MarketDataError, MarketDataService, ResilientMarket
+from app.services.exchange import INTERVAL_MS, Candle, MarketDataError, MarketDataService, ResilientMarket
 from app.services.futures import BinanceFuturesService
 from app.services.http import UpstreamError
 from app.strategies import get_strategy
@@ -40,7 +42,7 @@ from .state import AgentConfig, AgentState, Benchmark, DayMark, Decision, Market
 
 log = get_logger(__name__)
 
-CANDLES_PER_TICK = 120
+CANDLES_PER_TICK = 300  # enough for the slowest strategy (EMA 200) and to catch up after days asleep
 BENCHMARK_SYMBOL = "BTC/USDT"  # the "just buy bitcoin and hold" yardstick
 MAX_FUNDING_HOURS = 24 * 7  # a bot left alone for a month doesn't get a month of funding in one tick
 ATR_PERIOD = 14
@@ -113,6 +115,8 @@ class TradingAgent:
         equity_before = state.portfolio.equity(state.last_prices)
         perp = state.config.market == Market.PERP
         hours = self._hours_since(state.last_tick)
+        since = self._ms_of(state.last_tick)
+        interval = INTERVAL_MS.get(state.config.timeframe, 0)
         today = result.time[:10]
         if state.day_start is None or state.day_start.date != today:
             state.day_start = DayMark(date=today, equity=equity_before)
@@ -135,9 +139,11 @@ class TradingAgent:
             price = mark or closes[-1]
             state.last_prices[symbol] = price
             if perp:
-                self._settle_perp(state, symbol, candles[-1], price, funding, hours, result)
+                self._settle_perp(state, symbol, self._bars(candles, state.portfolio.perp_positions.get(symbol),
+                                                            since, interval, price), price, funding, hours, result)
             else:
-                self._settle_spot(state, symbol, candles[-1], price, result)
+                self._settle_spot(state, symbol, self._bars(candles, state.portfolio.positions.get(symbol),
+                                                            since, interval, price), result)
 
             signal = strategy.evaluate(symbol, closes)
             decision = Decision(time=result.time, symbol=symbol, action=signal.action,
@@ -186,41 +192,53 @@ class TradingAgent:
             position.risk_quote = plan.risk_quote
         return [trade] if trade else []
 
-    def _settle_spot(self, state: AgentState, symbol: str, candle: Candle, price: float,
+    def _settle_spot(self, state: AgentState, symbol: str, bars: list[tuple[float, float, float]],
                      result: TickResult) -> None:
-        """Sell a holding whose stop or target the last candle reached."""
+        """Sell a holding whose stop or target a candle since the last tick reached."""
         position = state.portfolio.positions.get(symbol)
         if not position:
             return
-        hit = self._exit_on(position.stop, position.target, position.entry_bar, True, candle, price)
-        if not hit:
+        for low, high, _close in bars:
+            kind = exit_hit(True, low, high, position.stop, position.target)
+            if kind is None:
+                continue
+            fill = position.stop if kind == "stop" else position.target
+            reason = self._exit_reason(kind, fill)
+            sell = Signal(strategy=state.config.strategy, symbol=symbol, action=Action.SELL, confidence=1.0,
+                          reason=reason)
+            trade = self.executor.execute(state.portfolio, sell, fill, state.config.trade_fraction)
+            if trade:
+                result.trades.append(trade)
+                self.memory.remember(state, Decision(time=result.time, symbol=symbol, action=Action.SELL,
+                                                     confidence=1.0, reason=reason, strategy=state.config.strategy,
+                                                     price=fill, executed=True))
             return
-        kind, fill = hit
-        reason = self._exit_reason(kind, fill)
-        sell = Signal(strategy=state.config.strategy, symbol=symbol, action=Action.SELL, confidence=1.0,
-                      reason=reason)
-        trade = self.executor.execute(state.portfolio, sell, fill, state.config.trade_fraction)
-        if trade:
-            result.trades.append(trade)
-            self.memory.remember(state, Decision(time=result.time, symbol=symbol, action=Action.SELL,
-                                                 confidence=1.0, reason=reason, strategy=state.config.strategy,
-                                                 price=fill, executed=True))
 
     # ------------------------------------------------------- exits and risk
 
     @staticmethod
-    def _exit_on(stop: float | None, target: float | None, entry_bar: int | None, long: bool, candle: Candle,
-                 price: float) -> tuple[str, float] | None:
-        """(stop|target, fill price) when the candle reached one. On the candle
-        the position filled on, only the price since then counts: its earlier
-        low or high happened before the entry."""
-        if stop is None and target is None:
+    def _bars(candles: list[Candle], position, since_ms: int | None, interval: int,
+              price: float) -> list[tuple[float, float, float]]:
+        """(low, high, close) of the candles an open position still has to be
+        checked against, oldest first: those that closed since the last tick
+        and after its entry, then the one still forming. On the candle the
+        position filled on only the current price counts, since its earlier
+        range happened before the entry."""
+        entry_bar = getattr(position, "entry_bar", None)
+        last = candles[-1]
+        bars = [(c.low, c.high, c.close) for c in candles[:-1]
+                if since_ms is not None and c.time + interval > since_ms and (entry_bar is None or c.time > entry_bar)]
+        bars.append((price, price, price) if last.time == entry_bar else (last.low, last.high, price))
+        return bars
+
+    @staticmethod
+    def _ms_of(iso: str | None) -> int | None:
+        if not iso:
             return None
-        low, high = (price, price) if candle.time == entry_bar else (candle.low, candle.high)
-        kind = exit_hit(long, low, high, stop, target)
-        if kind is None:
+        try:
+            return int(datetime.fromisoformat(iso).timestamp() * 1000)
+        except ValueError:
             return None
-        return kind, stop if kind == "stop" else target
 
     @staticmethod
     def _exit_reason(kind: str, fill: float) -> str:
@@ -306,41 +324,44 @@ class TradingAgent:
             log.warning("premium index for %s unavailable: %s", pair, error)
         return candles, mark, funding
 
-    def _settle_perp(self, state: AgentState, symbol: str, candle: Candle, mark: float, funding: float,
-                     hours: float, result: TickResult) -> None:
-        """Before looking at a new signal: charge funding and liquidate if the
-        last candle traded through the liquidation price."""
+    def _settle_perp(self, state: AgentState, symbol: str, bars: list[tuple[float, float, float]], mark: float,
+                     funding: float, hours: float, result: TickResult) -> None:
+        """Before looking at a new signal: charge funding, then walk the
+        candles since the last tick and take the first of stop, target or
+        liquidation. A stop inside the liquidation level fills before it."""
         position = state.portfolio.perp_positions.get(symbol)
         if not position:
             return
         self.perp_executor.accrue_funding(state.portfolio, symbol, funding, hours, mark)
         long = position.side == Side.LONG
-        hit = self._exit_on(position.stop, position.target, position.entry_bar, long, candle, mark)
-        stop_first = hit and (hit[0] == "target" or (
-            hit[1] > position.liquidation_price if long else hit[1] < position.liquidation_price))
-        if hit and stop_first and position.margin > 0:  # a stop inside liquidation fills before it
-            kind, fill = hit
-            reason = self._exit_reason(kind, fill)
-            trade = self.perp_executor.close(state.portfolio, symbol, fill, result.time, state.config.strategy, reason)
-            if trade:
-                result.trades.append(trade)
-                self.memory.remember(state, Decision(
-                    time=result.time, symbol=symbol, action=trade.side, confidence=1.0, reason=reason,
-                    strategy=state.config.strategy, price=fill, executed=True,
-                ))
-            return
-        if not self.perp_executor.is_liquidated(position, candle.low, candle.high):
-            return
-        trade = self.perp_executor.close(state.portfolio, symbol, mark, result.time, state.config.strategy,
-                                         "liquidación: el precio cruzó el nivel de liquidación", liquidated=True)
-        if trade:
-            result.trades.append(trade)
-            self.memory.remember(state, Decision(
-                time=result.time, symbol=symbol, action=trade.side, confidence=1.0,
-                reason=f"liquidación de la posición {position.side} a {position.liquidation_price:.2f}",
-                strategy=state.config.strategy, price=position.liquidation_price, executed=True,
-            ))
-            log.warning("liquidated %s %s: margin %.2f lost", position.side, symbol, position.margin)
+        liq = position.liquidation_price
+        for low, high, _close in bars:
+            kind = exit_hit(long, low, high, position.stop, position.target) if position.margin > 0 else None
+            fill = (position.stop if kind == "stop" else position.target) if kind else None
+            if kind and (kind == "target" or (fill > liq if long else fill < liq)):
+                reason = self._exit_reason(kind, fill)
+                trade = self.perp_executor.close(state.portfolio, symbol, fill, result.time, state.config.strategy,
+                                                 reason)
+                if trade:
+                    result.trades.append(trade)
+                    self.memory.remember(state, Decision(
+                        time=result.time, symbol=symbol, action=trade.side, confidence=1.0, reason=reason,
+                        strategy=state.config.strategy, price=fill, executed=True,
+                    ))
+                return
+            if self.perp_executor.is_liquidated(position, low, high):
+                trade = self.perp_executor.close(state.portfolio, symbol, mark, result.time, state.config.strategy,
+                                                 "liquidación: el precio cruzó el nivel de liquidación",
+                                                 liquidated=True)
+                if trade:
+                    result.trades.append(trade)
+                    self.memory.remember(state, Decision(
+                        time=result.time, symbol=symbol, action=trade.side, confidence=1.0,
+                        reason=f"liquidación de la posición {position.side} a {liq:.2f}",
+                        strategy=state.config.strategy, price=liq, executed=True,
+                    ))
+                    log.warning("liquidated %s %s: margin %.2f lost", position.side, symbol, position.margin)
+                return
 
     @staticmethod
     def _perp_actionable(state: AgentState, signal: Signal, decision: Decision) -> bool:

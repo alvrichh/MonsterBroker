@@ -311,3 +311,44 @@ def test_bot_state_survives_a_wiped_disk(client, tmp_path):
     assert agent.state().ticks == 0  # the file is gone: back to the initial state
     assert asyncio.run(bot_store.restore(agent)) is True
     assert (agent.state().ticks, agent.state().portfolio.cash) == (7, 1234.5)
+
+
+class TimedMarket:
+    """Hourly candles ending at the current hour, one unit either side of the close."""
+
+    def __init__(self, closes):
+        self.closes = closes
+
+    def candles(self):
+        import time
+
+        hour = 3_600_000
+        last = int(time.time() * 1000) // hour * hour
+        first = last - (len(self.closes) - 1) * hour
+        return [Candle(time=first + i * hour, open=c, high=c + 1, low=c - 1, close=c, volume=1.0)
+                for i, c in enumerate(self.closes)]
+
+    async def ohlcv(self, symbol, timeframe="1h", limit=100):
+        return self.candles()
+
+
+@pytest.mark.asyncio
+async def test_a_stop_hit_while_asleep_is_taken_at_the_stop(tmp_path):
+    market = TimedMarket(GOLDEN)
+    agent = agent_with(tmp_path, market, stop_atr=1.0, target_r=2.0, risk_per_trade=0.002)
+    await agent.tick()
+    state = agent.state()
+    position = state.portfolio.positions["BTC/USDT"]
+    stop = position.stop
+    # As if the bot had entered five hours ago and slept since.
+    hour = 3_600_000
+    position.entry_bar -= 5 * hour
+    state.last_tick = "2020-01-01T00:00:00+00:00"
+    agent.memory.save(state)
+
+    # Three candles ago the price dipped through the stop, then recovered.
+    market.closes = GOLDEN[:-3] + [stop - 0.5, 101.0, 101.0]
+    result = await agent.tick()
+    sale = result.trades[0]
+    assert sale.side == "sell" and sale.price == pytest.approx(stop)
+    assert sale.pnl < 0 and sale.r == pytest.approx(-1.0)
