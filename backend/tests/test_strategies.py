@@ -94,3 +94,18 @@ def test_donchian_breakout_buys_strength_and_sells_weakness():
     assert DonchianBreakout().evaluate("BTC/USDT", flat).action == Action.HOLD
     assert DonchianBreakout().evaluate("BTC/USDT", [*flat, 103.0]).action == Action.BUY
     assert DonchianBreakout().evaluate("BTC/USDT", [*flat, 99.0]).action == Action.SELL
+
+
+def test_trend_pullback_only_buys_dips_in_an_uptrend():
+    from app.strategies.trend_pullback import TrendPullback
+
+    rising = [100.0 + i * 0.5 for i in range(230)]
+    dip = [*rising, 212.0, 209.0, 206.0, 204.0, 203.0]  # RSI well under 40
+    assert TrendPullback().evaluate("BTC/USDT", dip).action == Action.HOLD  # still falling
+    recovered = [*dip, 207.0, 211.0]
+    signal = TrendPullback().evaluate("BTC/USDT", recovered)
+    assert signal.action == Action.BUY, signal.reason
+
+    falling = [300.0 - i * 0.5 for i in range(230)]
+    same_dip_in_a_downtrend = [*falling, 183.0, 181.0, 180.0, 182.0, 184.0]
+    assert TrendPullback().evaluate("BTC/USDT", same_dip_in_a_downtrend).action != Action.BUY
