@@ -95,3 +95,30 @@ class PerformanceOut(BaseModel):
     by_symbol: dict[str, SymbolStatsOut]
     starting_equity: float
     equity: list[EquityPoint]
+
+
+class BacktestRow(BaseModel):
+    strategy: str
+    description: str
+    total_return: float
+    trades: int
+    win_rate: float | None
+    avg_r: float | None
+    profit_factor: float | None
+    max_drawdown: float
+    equity: list[float]  # thinned out, for a small chart
+
+
+class BacktestOut(BaseModel):
+    symbol: str
+    timeframe: str
+    candles: int
+    start: int  # open time (ms) of the first and last candle traded
+    end: int
+    hold_return: float
+    market: Market
+    stop_atr: float
+    target_r: float
+    trailing_stop: bool
+    fee: float
+    rows: list[BacktestRow]  # best return first

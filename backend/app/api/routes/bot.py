@@ -4,14 +4,24 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from starlette.concurrency import run_in_threadpool
 
 from app.agent.agent import TickResult
-from app.agent.state import AgentState, Decision
+from app.agent.state import AgentState, Decision, Market
 from app.api.deps import AgentDep, CurrentUser, DbSession, MarketDep, QuestsDep, SettingsDep, get_current_user
-from app.api.schemas.bot import ConfigIn, PerformanceOut, PerpPositionOut, StatusOut, StrategyOut, TradesOut
+from app.api.schemas.bot import (
+    BacktestOut,
+    BacktestRow,
+    ConfigIn,
+    PerformanceOut,
+    PerpPositionOut,
+    StatusOut,
+    StrategyOut,
+    TradesOut,
+)
 from app.services import bot_store
 from app.services.exchange import MarketDataError
 from app.services.quests import EVENT_BOT_CONFIG, EVENT_BOT_TICK, EVENT_PERP_MODE
 from app.services.timemachine import TimeMachineError, TimeMachineOut, run_time_machine
 from app.strategies import STRATEGIES, get_strategy
+from app.tools.backtest import Rules, backtest
 from app.tools.performance import ClosedTrade, summarize
 
 router = APIRouter()
@@ -151,4 +161,59 @@ def performance(agent: AgentDep, settings: SettingsDep):
         streak=stats.streak, max_drawdown=stats.max_drawdown,
         by_symbol={k: {"trades": v.trades, "wins": v.wins, "pnl": v.pnl} for k, v in stats.by_symbol.items()},
         starting_equity=starting, equity=state.equity_history,
+    )
+
+
+BACKTEST_CANDLES = 1000
+CHART_POINTS = 120
+
+
+def _thin(values: list[float], points: int = CHART_POINTS) -> list[float]:
+    if len(values) <= points:
+        return values
+    step = (len(values) - 1) / (points - 1)
+    return [values[round(i * step)] for i in range(points)]
+
+
+def _backtest_all(candles, symbol: str, rules: Rules) -> tuple[list[BacktestRow], int, float]:
+    highs, lows, closes = [c.high for c in candles], [c.low for c in candles], [c.close for c in candles]
+    rows, traded, hold = [], 0, 0.0
+    for strategy in STRATEGIES.values():
+        result = backtest(strategy, highs, lows, closes, rules, symbol)
+        p = result.performance
+        rows.append(BacktestRow(
+            strategy=strategy.name, description=strategy.description, total_return=result.total_return,
+            trades=p.closed, win_rate=p.win_rate, avg_r=p.avg_r, profit_factor=p.profit_factor,
+            max_drawdown=p.max_drawdown, equity=_thin(result.equity),
+        ))
+        if result.candles > traded:  # the strategy with the shortest warm-up sets the yardstick
+            traded, hold = result.candles, result.hold_return
+    rows.sort(key=lambda row: row.total_return, reverse=True)
+    return rows, traded, hold
+
+
+@router.get("/backtest", response_model=BacktestOut)
+async def run_backtest(agent: AgentDep, market: MarketDep,
+                       symbol: str = Query(..., pattern=r"^[A-Za-z0-9]+/[A-Za-z0-9]+$")):
+    """Every strategy over the last candles of the bot's timeframe, with the
+    bot's own stops, sizing and market, next to buying and holding. Spot
+    candles for both markets; no funding, liquidation or slippage."""
+    config = agent.state().config
+    try:
+        candles = await market.ohlcv(symbol.upper(), config.timeframe, BACKTEST_CANDLES)
+    except MarketDataError as error:
+        raise HTTPException(502, str(error)) from error
+    candles = candles[:-1]  # the last one is still forming
+    if len(candles) < 250:
+        raise HTTPException(422, f"too few candles: {len(candles)}")
+    perp = config.market == Market.PERP
+    rules = Rules(stop_atr=config.stop_atr, target_r=config.target_r, risk_per_trade=config.risk_per_trade,
+                  trade_fraction=config.trade_fraction, trailing_stop=config.trailing_stop,
+                  allow_shorts=perp and config.allow_shorts, leverage=config.leverage if perp else 1.0,
+                  fee=0.0004 if perp else 0.001)
+    rows, traded, hold = await run_in_threadpool(_backtest_all, candles, symbol.upper(), rules)
+    return BacktestOut(
+        symbol=symbol.upper(), timeframe=config.timeframe, candles=traded, start=candles[-traded].time,
+        end=candles[-1].time, hold_return=hold, market=config.market, stop_atr=config.stop_atr,
+        target_r=config.target_r, trailing_stop=config.trailing_stop, fee=rules.fee, rows=rows,
     )

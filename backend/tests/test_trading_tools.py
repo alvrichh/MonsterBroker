@@ -496,3 +496,28 @@ def test_backtest_runs_every_real_strategy():
         result = backtest(strategy, highs, lows, closes, Rules(), "BTC/USDT")
         assert len(result.equity) == result.candles > 0
         assert result.final_equity > 0
+
+
+def test_performance_and_backtest_routes(client):
+    from app.api.deps import get_market
+
+    class Market:
+        async def ohlcv(self, symbol, timeframe="1h", limit=100):
+            return wavy_candles(700)
+
+    empty = client.get("/api/bot/performance").json()
+    assert empty["closed"] == 0 and empty["equity"] == [] and empty["starting_equity"] == 10_000
+
+    client.app.dependency_overrides[get_market] = lambda: Market()
+    try:
+        response = client.get("/api/bot/backtest", params={"symbol": "BTC/USDT"})
+        assert response.status_code == 200, response.text
+        body = response.json()
+        assert {row["strategy"] for row in body["rows"]} == {"sma_cross", "rsi_reversion", "macd_cross",
+                                                             "donchian_breakout", "trend_pullback"}
+        returns = [row["total_return"] for row in body["rows"]]
+        assert returns == sorted(returns, reverse=True)
+        assert all(len(row["equity"]) <= 120 for row in body["rows"])
+        assert body["candles"] > 600 and body["stop_atr"] == 2.0
+    finally:
+        client.app.dependency_overrides.pop(get_market, None)
