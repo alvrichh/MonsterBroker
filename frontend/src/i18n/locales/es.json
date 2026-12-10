@@ -618,6 +618,8 @@
   "tm.fanLabel": "Abanico de precios simulados con el stop y el objetivo",
 
   "bot.trailing": "Stop dinámico: sigue al precio a la misma distancia y nunca retrocede",
+  "bot.auto": "Operar solo: una pasada por cada vela que cierra",
+  "bot.autoHint": "Funciona mientras el servidor está despierto; al despertar revisa las velas que se perdió para aplicar stops y objetivos.",
   "perf.title": "Rendimiento",
   "perf.lead": "Lo que el bot lleva hecho desde el último reinicio: su patrimonio frente a comprar y mantener, y el balance de sus operaciones cerradas.",
   "perf.closed": "Operaciones cerradas",

@@ -269,6 +269,11 @@ export default function Bot() {
                     </>
                   )}
                   <label className="check">
+                    <input type="checkbox" checked={Boolean(form.auto)} onChange={(e) => setForm({ ...form, auto: e.target.checked })} />
+                    <span>{t('bot.auto')}</span>
+                  </label>
+                  <small className="muted">{t('bot.autoHint')}</small>
+                  <label className="check">
                     <input type="checkbox" checked={form.use_llm_review} onChange={(e) => setForm({ ...form, use_llm_review: e.target.checked })} />
                     <span>{t('bot.llm')}</span>
                   </label>

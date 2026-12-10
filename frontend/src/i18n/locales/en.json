@@ -618,6 +618,8 @@
   "tm.fanLabel": "Fan of simulated prices with the stop and the target",
 
   "bot.trailing": "Trailing stop: follows the price at the same distance and never moves back",
+  "bot.auto": "Trade on its own: one pass per closed candle",
+  "bot.autoHint": "Runs while the server is awake; when it wakes up it checks the candles it missed to apply stops and targets.",
   "perf.title": "Performance",
   "perf.lead": "What the bot has done since the last reset: its equity against buying and holding, and what its closed trades add up to.",
   "perf.closed": "Closed trades",
