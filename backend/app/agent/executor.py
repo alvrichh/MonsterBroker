@@ -73,7 +73,10 @@ class PaperExecutor:
         value = position.amount * price
         portfolio.cash += value
         del portfolio.positions[signal.symbol]
-        return self._record(portfolio, signal, position.amount, price, value)
+        trade = self._record(portfolio, signal, position.amount, price, value)
+        trade.pnl = (price - position.avg_price) * position.amount
+        trade.r = trade.pnl / position.risk_quote if position.risk_quote else None
+        return trade
 
     @staticmethod
     def _record(portfolio: Portfolio, signal: Signal, amount: float, price: float, value: float) -> Trade:
@@ -140,7 +143,7 @@ class PerpExecutor:
             side=Action.SELL if position.side == Side.LONG else Action.BUY,
             amount=position.size, price=fill, value=position.size * fill, strategy=strategy, reason=reason,
             market=Market.PERP, action="liquidation" if liquidated else "close", position_side=position.side,
-            leverage=position.leverage, pnl=pnl, fee=fee,
+            leverage=position.leverage, pnl=pnl, fee=fee, r=pnl / position.risk_quote if position.risk_quote else None,
         )
         portfolio.trades.append(trade)
         return trade

@@ -30,6 +30,7 @@ class Position(BaseModel):
     stop: float | None = None
     target: float | None = None
     entry_bar: int | None = None  # open time (ms) of the candle it filled on
+    risk_quote: float | None = None  # quote lost if the first stop fills; the "1R" of this trade
 
 
 class PerpPosition(BaseModel):
@@ -49,6 +50,7 @@ class PerpPosition(BaseModel):
     stop: float | None = None
     target: float | None = None
     entry_bar: int | None = None  # open time (ms) of the candle it filled on
+    risk_quote: float | None = None  # quote lost if the first stop fills; the "1R" of this trade
 
     def unrealized_pnl(self, price: float) -> float:
         direction = 1.0 if self.side == Side.LONG else -1.0
@@ -72,7 +74,8 @@ class Trade(BaseModel):
     action: str = "fill"  # perp: open | close | liquidation
     position_side: Side | None = None
     leverage: float | None = None
-    pnl: float | None = None  # realised, net of fees, on perp closes
+    pnl: float | None = None  # realised, net of fees, on closes (spot sells and perp closes)
+    r: float | None = None  # pnl over the risk taken at the entry, when it had a stop
     fee: float = 0.0
 
 

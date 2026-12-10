@@ -54,6 +54,7 @@ class EntryPlan(BaseModel):
     target: float | None = None
     budget: float | None = None  # spot: cost; perps: margin
     entry_bar: int | None = None
+    risk_quote: float | None = None
     blocked: list[str] = Field(default_factory=list)
 
 
@@ -182,6 +183,7 @@ class TradingAgent:
         position = state.portfolio.positions.get(signal.symbol)
         if trade and signal.action == Action.BUY and position and plan:
             position.stop, position.target, position.entry_bar = plan.stop, plan.target, plan.entry_bar
+            position.risk_quote = plan.risk_quote
         return [trade] if trade else []
 
     def _settle_spot(self, state: AgentState, symbol: str, candle: Candle, price: float,
@@ -259,6 +261,7 @@ class TradingAgent:
             units = units_for_risk(max_loss, exits.risk, price, cash * config.trade_fraction, leverage)
             plan.stop, plan.target = exits.stop, exits.target
             plan.budget = units * price / leverage
+            plan.risk_quote = units * exits.risk
             liquidation = liquidation_price(Side.LONG if long else Side.SHORT, price, leverage) if perp else None
             check = replace(check, loss_at_stop=units * exits.risk, max_loss=max_loss, stop=exits.stop,
                             liquidation=liquidation)
@@ -378,6 +381,7 @@ class TradingAgent:
             position = portfolio.perp_positions[signal.symbol]
             if plan:
                 position.stop, position.target, position.entry_bar = plan.stop, plan.target, plan.entry_bar
+                position.risk_quote = plan.risk_quote
         return trades
 
     @staticmethod
