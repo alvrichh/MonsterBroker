@@ -23,6 +23,12 @@ async def lifespan(app: FastAPI):
     log.info("%s v%s starting (%s, paper=%s, db=%s, email=%s)", settings.app_name, __version__,
              settings.environment, settings.paper_trading, settings.db_url.split("://")[0], settings.email_backend)
     await init_db()
+    from app.api.deps import get_agent
+    from app.services import bot_store
+
+    agent = get_agent(settings)
+    if await bot_store.restore(agent):
+        log.info("bot state restored from the database")
     if settings.jwt_secret.startswith("change-me") or len(settings.jwt_secret.encode()) < 32:
         log.warning("JWT_SECRET is the example value or shorter than 32 bytes; set a real one before exposing this")
 

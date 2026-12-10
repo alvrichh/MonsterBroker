@@ -7,6 +7,7 @@ from app.agent.agent import TickResult
 from app.agent.state import AgentState, Decision
 from app.api.deps import AgentDep, CurrentUser, DbSession, MarketDep, QuestsDep, SettingsDep, get_current_user
 from app.api.schemas.bot import ConfigIn, PerpPositionOut, StatusOut, StrategyOut, TradesOut
+from app.services import bot_store
 from app.services.exchange import MarketDataError
 from app.services.quests import EVENT_BOT_CONFIG, EVENT_BOT_TICK, EVENT_PERP_MODE
 from app.services.timemachine import TimeMachineError, TimeMachineOut, run_time_machine
@@ -64,6 +65,7 @@ async def tick(agent: AgentDep, user: CurrentUser, session: DbSession, quests: Q
         result = await agent.tick()
     except NotImplementedError as error:
         raise HTTPException(501, str(error)) from error
+    await bot_store.backup(agent)
     await quests.record_event(session, user.id, EVENT_BOT_TICK)  # the "first tick" quest
     return result
 
@@ -77,6 +79,7 @@ async def update_config(body: ConfigIn, agent: AgentDep, settings: SettingsDep, 
         raise HTTPException(400, str(error.args[0])) from error
     except ValueError as error:
         raise HTTPException(400, str(error)) from error
+    await bot_store.backup(agent)
     # Points: touching the settings once, and switching to perpetuals once.
     await quests.record_event(session, user.id, EVENT_BOT_CONFIG)
     if body.market == "perp":
@@ -85,8 +88,10 @@ async def update_config(body: ConfigIn, agent: AgentDep, settings: SettingsDep, 
 
 
 @router.post("/reset", response_model=StatusOut, dependencies=signed_in)
-def reset(agent: AgentDep, settings: SettingsDep):
-    return _status(agent.reset(), settings.llm_enabled)
+async def reset(agent: AgentDep, settings: SettingsDep):
+    state = agent.reset()
+    await bot_store.backup(agent)
+    return _status(state, settings.llm_enabled)
 
 
 @router.get("/trades", response_model=TradesOut)

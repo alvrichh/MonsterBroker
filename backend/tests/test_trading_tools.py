@@ -287,3 +287,27 @@ def test_time_machine_route(client):
         assert client.get("/api/bot/timemachine", params={"symbol": "nope"}).status_code == 422
     finally:
         app.dependency_overrides.pop(get_market, None)
+
+
+# ------------------------------------------------------------ persistence
+
+
+def test_bot_state_survives_a_wiped_disk(client, tmp_path):
+    """Reset through the API, delete the working file as a redeploy would,
+    and the state comes back from the database."""
+    import asyncio
+
+    from app.api import deps
+    from app.services import bot_store
+
+    agent = deps._agent
+    state = agent.state()
+    state.ticks, state.portfolio.cash = 7, 1234.5
+    agent.memory.save(state)
+    asyncio.run(bot_store.backup(agent))
+    assert agent.memory.dirty is False
+
+    agent.memory._path.unlink()
+    assert agent.state().ticks == 0  # the file is gone: back to the initial state
+    assert asyncio.run(bot_store.restore(agent)) is True
+    assert (agent.state().ticks, agent.state().portfolio.cash) == (7, 1234.5)
