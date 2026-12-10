@@ -615,5 +615,27 @@
   "tm.manyNeither": "El {pn} de las simulaciones no toca ni stop ni objetivo en {n} velas; en esas decide el precio final.",
   "tm.avgDisagrees": "Aun así, la R media es {r}: las simulaciones que no tocan ningún lado tiran hacia el otro.",
   "tm.fine": "Simulación con las últimas {candles} velas de la moneda, no una predicción: el futuro puede hacer cosas que esas velas nunca hicieron. {replays} repeticiones, semilla {seed} (misma semilla, mismos números). Método portado de",
-  "tm.fanLabel": "Abanico de precios simulados con el stop y el objetivo"
+  "tm.fanLabel": "Abanico de precios simulados con el stop y el objetivo",
+
+  "perf.title": "Rendimiento",
+  "perf.lead": "Lo que el bot lleva hecho desde el último reinicio: su patrimonio frente a comprar y mantener, y el balance de sus operaciones cerradas.",
+  "perf.closed": "Operaciones cerradas",
+  "perf.winsLosses": "{wins} ganadas · {losses} perdidas",
+  "perf.winRate": "Aciertos",
+  "perf.totalPnl": "Resultado cerrado",
+  "perf.avgR": "R media",
+  "perf.avgRHint": "Resultado medio en veces el riesgo asumido. Por encima de 0, el método gana.",
+  "perf.profitFactor": "Factor de beneficio",
+  "perf.profitFactorHint": "Lo ganado entre lo perdido. Por encima de 1, gana más de lo que pierde.",
+  "perf.maxDrawdown": "Caída máxima",
+  "perf.maxDrawdownHint": "La mayor bajada desde un máximo anterior.",
+  "perf.streak": "Racha actual",
+  "perf.streakWins": "{n} ganadas",
+  "perf.streakLosses": "{n} perdidas",
+  "perf.bestWorst": "Mejor {best} · peor {worst}",
+  "perf.noClosed": "Todavía no ha cerrado ninguna operación.",
+  "perf.noCurve": "La curva aparece cuando el bot lleve al menos dos pasadas.",
+  "perf.chartLabel": "Patrimonio del bot ({bot}) frente a comprar y mantener ({hold}) desde el inicio",
+  "perf.chartNote": "Ambas líneas en USDT; la línea de puntos es el patrimonio inicial ({start}).",
+  "perf.hold": "Comprar y mantener"
 }

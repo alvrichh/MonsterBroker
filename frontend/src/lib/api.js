@@ -92,6 +92,7 @@ export const api = {
     config: (body) => request('/bot/config', { method: 'PUT', body }),
     trades: (limit = 50) => request('/bot/trades', { params: { limit } }),
     timeMachine: (params) => request('/bot/timemachine', { params }),
+    performance: () => request('/bot/performance'),
   },
 
   news: {

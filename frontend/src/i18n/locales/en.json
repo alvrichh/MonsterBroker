@@ -615,5 +615,27 @@
   "tm.manyNeither": "{pn} of the replays hit neither in {n} candles; the final price decides those.",
   "tm.avgDisagrees": "Average R is {r} all the same: the replays that hit neither pull it the other way.",
   "tm.fine": "A simulation from the coin's last {candles} candles, not a prediction: the future can do things those candles never did. {replays} replays, seed {seed} (same seed, same numbers). Method ported from",
-  "tm.fanLabel": "Fan of simulated prices with the stop and the target"
+  "tm.fanLabel": "Fan of simulated prices with the stop and the target",
+
+  "perf.title": "Performance",
+  "perf.lead": "What the bot has done since the last reset: its equity against buying and holding, and what its closed trades add up to.",
+  "perf.closed": "Closed trades",
+  "perf.winsLosses": "{wins} won · {losses} lost",
+  "perf.winRate": "Win rate",
+  "perf.totalPnl": "Closed result",
+  "perf.avgR": "Average R",
+  "perf.avgRHint": "Average result in multiples of the risk taken. Above 0, the method makes money.",
+  "perf.profitFactor": "Profit factor",
+  "perf.profitFactorHint": "Money won divided by money lost. Above 1, it wins more than it loses.",
+  "perf.maxDrawdown": "Max drawdown",
+  "perf.maxDrawdownHint": "The deepest fall from an earlier high.",
+  "perf.streak": "Current streak",
+  "perf.streakWins": "{n} won",
+  "perf.streakLosses": "{n} lost",
+  "perf.bestWorst": "Best {best} · worst {worst}",
+  "perf.noClosed": "No closed trades yet.",
+  "perf.noCurve": "The curve shows up once the bot has made at least two passes.",
+  "perf.chartLabel": "Bot equity ({bot}) against buying and holding ({hold}) since the start",
+  "perf.chartNote": "Both lines in USDT; the dotted line is the starting equity ({start}).",
+  "perf.hold": "Buy and hold"
 }

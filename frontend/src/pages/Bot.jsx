@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import BotVsHodl from '../components/BotVsHodl.jsx';
 import Notice from '../components/Notice.jsx';
+import Performance from '../components/Performance.jsx';
 import RangeField from '../components/RangeField.jsx';
 import StatCard from '../components/StatCard.jsx';
 import TimeMachine from '../components/TimeMachine.jsx';
@@ -108,6 +109,7 @@ export default function Bot() {
           </div>
 
           <BotVsHodl status={s} />
+          <Performance stamp={`${s.ticks}-${s.portfolio.trades.length}`} benchmark={s.benchmark} />
 
           {canDrive ? (
             <div className="actions">

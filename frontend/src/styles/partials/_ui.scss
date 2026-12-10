@@ -649,6 +649,14 @@ input[type="range"] {
   }
 }
 
+.stat--up .stat__value {
+  color: var(--up);
+}
+
+.stat--down .stat__value {
+  color: var(--down);
+}
+
 /* Notices ---------------------------------------------------------------- */
 
 .notice {

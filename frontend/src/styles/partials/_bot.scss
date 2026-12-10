@@ -383,3 +383,78 @@
   border-left-color: var(--down);
   background: var(--down-wash);
 }
+
+/* Performance and backtest ------------------------------------------------ */
+
+.perf {
+  margin-bottom: 16px;
+
+  > p {
+    margin-top: 4px;
+  }
+}
+
+.perf__stats {
+  margin: 16px 0;
+}
+
+.perf__empty {
+  margin: 16px 0;
+}
+
+.perf__chart {
+  margin: 16px 0 0;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 8px;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-sm);
+    background: var(--bg-2);
+    touch-action: pan-y;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    font-size: 0.82rem;
+  }
+}
+
+.perf__line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.perf__line--bot {
+  stroke: var(--accent);
+}
+
+.perf__line--hold {
+  stroke: var(--series-2);
+}
+
+.perf__swatch--bot {
+  background: var(--accent);
+}
+
+.perf__swatch--hold {
+  background: var(--series-2);
+}
+
+.perf__base {
+  stroke: var(--muted);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.perf__cross {
+  stroke: var(--rule-strong);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
