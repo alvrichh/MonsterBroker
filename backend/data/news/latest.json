@@ -19,7 +19,7 @@
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -31,82 +31,239 @@
       ]
     },
     {
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
       "source": "CoinDesk",
-      "date": "2026-12-11",
-      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "date": "2026-12-12",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
       "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c55772d7fcbcce53437ae3205ad04488d9ba359a-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/cb619930240c7401164695bdba87f4519a2cc7cf-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-      "source": "CoinDesk",
-      "date": "2026-12-11",
-      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/20bab2d8d01aedcee1025485099df7b09559e279-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-      "source": "CoinDesk",
-      "date": "2026-12-11",
-      "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c6a8d9e5fa0a7902d01bc64094e514fa9a1ac32b-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "tags": [
+        "Bitcoin",
+        "DeFi",
         "Exchanges"
       ]
     },
     {
-      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
       "source": "CoinDesk",
-      "date": "2026-12-11",
-      "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "date": "2026-12-12",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
       "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/85a1e3aaf1e271c7fd7bb02766e2fdfd9dc62e3b-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/15569874f2b9412edcf4f48704e5bbfac7d33fe1-2500x1560.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "tags": [
-        "Bitcoin",
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "source": "CoinDesk",
+      "date": "2026-12-12",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "DeFi",
+        "Security",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "source": "CoinDesk",
+      "date": "2026-12-12",
+      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/878b5c61e448bcb5ef4702adf9702d65333a3d0d-1440x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Crypto"
+      ]
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "source": "Cointelegraph",
+      "date": "2026-12-12",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg",
+      "tags": [
+        "Exchanges",
         "AI"
       ]
     },
     {
-      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "source": "Cointelegraph",
-      "date": "2026-12-11",
-      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png",
+      "date": "2026-12-12",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg",
+      "tags": [
+        "Bitcoin",
+        "Markets",
+        "AI"
+      ]
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "source": "Cointelegraph",
+      "date": "2026-12-12",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg",
+      "tags": [
+        "Crypto"
+      ]
+    },
+    {
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "source": "Decrypt",
+      "date": "2026-12-12",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_5-pID_4.png",
+      "tags": [
+        "Security",
+        "AI"
+      ]
+    },
+    {
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "source": "The Block",
+      "date": "2026-12-12",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2232628936-scaled.jpg",
+      "tags": [
+        "Bitcoin",
+        "Security"
+      ]
+    },
+    {
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "source": "The Block",
+      "date": "2026-12-12",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309058996-scaled.jpg",
+      "tags": [
+        "Bitcoin",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block",
+      "date": "2026-12-12",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg",
+      "tags": [
+        "Altcoins",
+        "Security",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "source": "The Block",
+      "date": "2026-12-12",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+      "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297808052-3.jpg",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-12",
+      "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "summary": "&#9654; Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin’s Post-Quantum Tripwire Des…",
+      "image": "https://img.youtube.com/vi/XPUGbtlr7UU/hqdefault.jpg",
+      "tags": [
+        "Bitcoin",
+        "DeFi"
+      ]
+    },
+    {
+      "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
+      "source": "CryptoSlate",
+      "date": "2026-12-12",
+      "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+      "summary": "The Dec. 11 draft reserves up to 6,144 seats for the core, and the stake behind those votes would depend on consolidation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-core-voting-chamber.webp",
+      "tags": [
+        "Ethereum"
+      ]
+    },
+    {
+      "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
+      "source": "CryptoSlate",
+      "date": "2026-12-12",
+      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+      "summary": "Ledger says users who signed many transactions from one address in an affected app should update first, then move those funds to a new account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ledger-wallet-exam-loupe.webp",
+      "tags": [
+        "Bitcoin",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+      "source": "CryptoSlate",
+      "date": "2026-12-12",
+      "url": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
+      "summary": "At the end of September, every $100 in Hashdex&#039;s crypto index fund included $3.34 worth of HYPE, the token behind Hyperliquid&#039;s trading network. The same $100 in Franklin Templeton&#039;s crypto index fund included none. As recently as August, the company that runs Fra…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/hype-etf-departure.webp",
       "tags": [
         "Regulation",
         "Markets"
       ]
     },
     {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "source": "Cointelegraph",
-      "date": "2026-12-11",
-      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png",
+      "title": "Utah could let AI send prescription renewals in a doctor’s name before individual review",
+      "source": "CryptoSlate",
+      "date": "2026-12-12",
+      "url": "https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/",
+      "summary": "A medical-board workgroup wants AI to prove it can meet the clinical standard of care, while Utah still requires prior approval for Doctronic renewals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your i…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ai-clinical-oversight-lens.webp",
       "tags": [
-        "Regulation"
+        "AI"
       ]
     },
     {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "source": "Cointelegraph",
-      "date": "2026-12-11",
-      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png",
+      "title": "Cobo Co-Founder Says AI Agent Moved $37M in Kaspa",
+      "source": "The Defiant",
+      "date": "2026-12-12",
+      "url": "https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa",
+      "summary": "Unlost’s broader custody tally covers 98 Bitcoin and Kaspa addresses. The project tells original owners to email to verify ownership and reclaim their funds.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/598e6ee4d22af2f994e4a9f069c3f230ac66ee88-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "Bitcoin",
+        "AI"
+      ]
+    },
+    {
+      "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
+      "source": "The Defiant",
+      "date": "2026-12-12",
+      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
+      "summary": "The retarget slightly more than erased the Nov. 27 increase. At unchanged bitcoin prices and rewards per block, it lifts expected mining revenue per unit of computing power by 7.73%.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
       "tags": [
         "Bitcoin"
+      ]
+    },
+    {
+      "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
+      "source": "The Defiant",
+      "date": "2026-12-12",
+      "url": "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim",
+      "summary": "OpenAI credits the manuscripts to an unnamed internal model. It released code for checking selected claims but said it did not run the proof checkers while preparing the update.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/c8bdb68416d521ba08c812aebc55bee848a7e7bf-2048x1152.webp?fm=webp&q=85",
+      "tags": [
+        "Crypto"
       ]
     },
     {
@@ -144,65 +301,6 @@
       ]
     },
     {
-      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-      "source": "Decrypt",
-      "date": "2026-12-11",
-      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-      "source": "The Block",
-      "date": "2026-12-11",
-      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-      "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg",
-      "tags": [
-        "DeFi"
-      ]
-    },
-    {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "source": "The Block",
-      "date": "2026-12-11",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-      "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874165-scaled.jpg",
-      "tags": [
-        "Bitcoin",
-        "Security"
-      ]
-    },
-    {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "source": "The Block",
-      "date": "2026-12-11",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1638089906-scaled.jpg",
-      "tags": [
-        "Bitcoin",
-        "Regulation"
-      ]
-    },
-    {
-      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-      "source": "The Block",
-      "date": "2026-12-11",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-      "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1400326189-1.jpg",
-      "tags": [
-        "Bitcoin",
-        "Markets",
-        "AI"
-      ]
-    },
-    {
       "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
       "source": "Bitcoin Magazine",
       "date": "2026-12-11",
@@ -234,100 +332,6 @@
       "image": "https://img.youtube.com/vi/BnPj356IW9c/hqdefault.jpg",
       "tags": [
         "Bitcoin"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-      "source": "Bitcoin Magazine",
-      "date": "2026-12-11",
-      "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-      "summary": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments. This pos…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Goldman-Sachs-Withdraws-Planned-Bitcoin-Premium-Income-ETF-Before-Launch.jpg",
-      "tags": [
-        "Bitcoin",
-        "Regulation",
-        "Markets"
-      ]
-    },
-    {
-      "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
-      "source": "CryptoSlate",
-      "date": "2026-12-11",
-      "url": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
-      "summary": "Treasury funding held steady from Dec. 7 to 9, giving traders a baseline for watching Bitcoin futures at year-end. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/treasury-clearing-collateral-net.webp",
-      "tags": [
-        "Bitcoin",
-        "Regulation",
-        "Markets"
-      ]
-    },
-    {
-      "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
-      "source": "CryptoSlate",
-      "date": "2026-12-11",
-      "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
-      "summary": "The proposed NYSE venue would swap stablecoins for shares immediately, while Nasdaq’s Latitude would net trades during the day and leave the official record for its equity tokens with issuers or their transfer agents. Read the full story on CryptoSlate Understand the crypto stor…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tokenized-stock-paired-exchange.webp",
-      "tags": [
-        "Stablecoins",
-        "Web3",
-        "AI"
-      ]
-    },
-    {
-      "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-      "source": "CryptoSlate",
-      "date": "2026-12-11",
-      "url": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-      "summary": "The Labor Department’s $240 billion illustration counts entire funds that include alternatives, and Bitcoin exposure would depend on which investments plans select and where contributions go. Read the full story on CryptoSlate Understand the crypto stories that matter and what t…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-fiduciary-default-choice.webp",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
-      "source": "CryptoSlate",
-      "date": "2026-12-11",
-      "url": "https://cryptoslate.com/an-experiment-with-claude-reveals-why-giving-ai-agents-more-freedom-may-backfire/",
-      "summary": "Anydevice’s benchmark put LingBot-VA at 1.31 seconds per cycle with engineer-written checks, down from 2.98 seconds without feedback. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/robot-compute-quality-checks.webp",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
-      "source": "The Defiant",
-      "date": "2026-12-11",
-      "url": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
-      "summary": "The Dec. 11 directive calls for voluntary work with AI firms and could tie some federal infrastructure funding to minimum, risk-based cybersecurity practices.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7955f97a566fdc6ab0331e6a4f3d069e9fa891b8-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Five Chinese AI Flagships Debut Without Open Weights",
-      "source": "The Defiant",
-      "date": "2026-12-11",
-      "url": "https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights",
-      "summary": "Only one of the five, Moonshot AI’s Kimi K3.1 Pro, had released its weights by Dec. 11. MiniMax and Z.ai said they planned to release theirs after safety work.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/30e86a128c91e904ab330fa188e97aeee5691668-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Render Says Budget Passed With 23% Issuance Cut",
-      "source": "The Defiant",
-      "date": "2026-12-11",
-      "url": "https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut",
-      "summary": "The smaller budget is set to begin Dec. 20. Separately, the plan raises node-operator rewards funding by 20% on each of Render’s graphics and AI computing subnets starting with the first reward period after final approval. The funding covers availability and job rewards.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/6f264f8bdc506e8d3038500fb5b533751b18a474-2048x1152.webp?fm=webp&q=85",
-      "tags": [
-        "AI"
       ]
     },
     {
