@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2026-12-18
+# MonsterBroker · Radar cripto · 2026-12-19
 
 **Radar cripto**
 
@@ -8,12 +8,30 @@
 
 ## Noticias
 
+- **[Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)** — CoinDesk · 2026-12-19 · `Bitcoin` `Ethereum` `Markets`
+- **[Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197)** — The Block · 2026-12-19 · `Bitcoin` `Web3`
+  In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
+- **[Why Evernorth needed 20 million more XRP just to stand still](https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/)** — CryptoSlate · 2026-12-19 · `Regulation` `Altcoins`
+  Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind tho…
+- **[SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus](https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/)** — CryptoSlate · 2026-12-19 · `DeFi` `Regulation`
+  Aave’s proposed rate changes and Morpho Blue’s fee switch show how pool administrators can reshape returns after users deposit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation](https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/)** — CryptoSlate · 2026-12-19 · `Stablecoins` `Regulation` `Web3` `Markets`
+  A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Russia could reverse months of USDT tax charges under new legislation](https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/)** — CryptoSlate · 2026-12-19 · `Stablecoins` `Regulation`
+  Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Panoptic Halts V2 Options Markets After Funds Drained](https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained)** — The Defiant · 2026-12-19 · `Ethereum` `Security` `Web3` `Markets`
+  Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.
+- **[3Jane Turns to Auctions as Re Works to Reopen Redemptions](https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions)** — The Defiant · 2026-12-19 · `Crypto`
+  USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.
+- **[Prime Intellect Releases INTELLECT-4 With Open Weights](https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights)** — The Defiant · 2026-12-19 · `AI`
+  The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.
+- **[DeepMind Extends Security Proofs for an Arm Build of libsignal](https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal)** — The Defiant · 2026-12-19 · `AI`
+  Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.
 - **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-18 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - **[Bitcoin’s year in summary: More pain, less gain](https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain)** — CoinDesk · 2026-12-18 · `Bitcoin`
-- **[Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains)** — CoinDesk · 2026-12-18 · `Bitcoin`
+- **[Live updates: Bitcoin pulls off worst levels as stocks move higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains)** — CoinDesk · 2026-12-18 · `Bitcoin`
 - **[Bank of Japan lifts rates to 31-year high as global tightening picks up](https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges)** — CoinDesk · 2026-12-18 · `Crypto`
-- **[Bitcoin developers pitch 'Waystone' to guard against quantum computers](https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers)** — CoinDesk · 2026-12-18 · `Bitcoin`
 - **[Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-18 · `Ethereum` `DeFi` `Regulation` `Layer 2`
   Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.
 - **[OKX credits regulated derivatives for its European volume surge](https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-18 · `Regulation` `Exchanges`
@@ -34,33 +52,15 @@
   Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.
 - **[FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion](https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080)** — The Block · 2026-12-18 · `Security`
   North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.
-- **[Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges](https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074)** — The Block · 2026-12-18 · `Crypto`
-  The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.
-- **[Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen](https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/)** — CryptoSlate · 2026-12-18 · `Bitcoin`
-  A higher rate can lift refinancing costs, while a stronger yen can raise the dollar cost of repaying unhedged debt sooner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Solana is racing to protect crypto exchange deposits from future quantum attacks](https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/)** — CryptoSlate · 2026-12-18 · `Exchanges` `Altcoins` `Security`
-  A proposed validator vote would cover blocks with a qualifying proof and their verified ancestors, while new deposits would still need secure signatures and a live network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get T…
-- **[KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline](https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/)** — CryptoSlate · 2026-12-18 · `Regulation`
-  Some KuCoin Global withdrawals can qualify if they are needed to end a covered relationship by Jan. 7, and receiving providers may still restrict transfers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in y…
-- **[A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management](https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/)** — CryptoSlate · 2026-12-18 · `Regulation`
-  The Hong Kong fund’s September balances put the focus on what investors pay and how they buy the same strategy through different channels. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Starknet Foundation Plans Larger Validator Delegations](https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations)** — The Defiant · 2026-12-18 · `DeFi` `Layer 2`
-  Current recipients in the program will have to reapply, and selected validators could take up to 15% of their delegators’ staking rewards.
-- **[Reuters: Huawei Targets Over 2 Million AI Chips in 2027](https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027)** — The Defiant · 2026-12-18 · `AI`
-  One Reuters source described the target as supplier planning guidance, not a delivery forecast. A shortage of high-speed memory could keep Huawei from reaching it.
-- **[Chainflip Says Deposits and Withdrawals Are Back](https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back)** — The Defiant · 2026-12-18 · `Bitcoin` `Ethereum` `DeFi` `Exchanges`
-  The cross-chain exchange says it reconnected Bitcoin and Ethereum after the November vault hack. Its own swaps remain paused as it waits for liquidity providers to return.
-- **[Japan Proposes Dropping a Tax Filing for Stablecoin Trusts](https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts)** — The Defiant · 2026-12-18 · `Stablecoins`
-  The ruling parties’ proposal would drop the beneficiary-by-beneficiary filing under Japan’s Inheritance Tax Act for qualifying trusts, removing one obstacle to circulating yen stablecoins on public blockchains.
 - **[Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days](https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/)** — NewsBTC · 2026-12-18 · `Regulation` `Altcoins`
   Forward Industries held 8.48 million SOL and equivalents as of December 11, but its treasury value fell by more than half since September. Its $548 million annual loss and new loan terms reveal the cost of the downturn.
 - **[Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze](https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/)** — NewsBTC · 2026-12-18 · `Bitcoin`
   Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.
-- **[CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers](https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin)** — Bitcoin Magazine · 2026-12-17 · `Bitcoin`
-  Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins cove…
-- **[Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself](https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop)** — Bitcoin Magazine · 2026-12-17 · `Bitcoin`
-  Bitcoin Magazine Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself Onramp’s year-end report said the five sources of support that weakened in 2026 were never features of bitcoin itself, and it forecast “the largest theft in human history” in 202…
-- **[Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?](https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/)** — NewsBTC · 2026-12-17 · `Bitcoin` `Markets`
-  A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.
-- **[Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked](https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/)** — NewsBTC · 2026-12-17 · `Regulation` `Exchanges` `Web3`
-  Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.
+- **[Marty Bent: The Real Endgame Behind the AI and Quantum Panic](https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic)** — Bitcoin Magazine · 2026-12-18 · `Bitcoin` `AI`
+  &#9654; Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: The Real Endgame Behind the AI and Q…
+- **[Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades](https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades)** — Bitcoin Magazine · 2026-12-18 · `Bitcoin`
+  &#9654; Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Inst…
+- **[UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin](https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire)** — Bitcoin Magazine · 2026-12-18 · `Bitcoin` `Markets`
+  Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consen…
+- **[Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire](https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone)** — Bitcoin Magazine · 2026-12-18 · `Bitcoin`
+  Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography. This post Bitcoin Developers Publish Waystone Proposal to Up…

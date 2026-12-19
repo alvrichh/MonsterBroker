@@ -1,8 +1,130 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "headline": "Radar cripto",
   "insight": "Titulares recientes de medios cripto, agrupados por tema. Resumen con IA no disponible.",
   "items": [
+    {
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+      "source": "CoinDesk",
+      "date": "2026-12-19",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/3a10f0f1f99cb5edbe4443d5281553bd75080b6b-6048x4024.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "source": "The Block",
+      "date": "2026-12-19",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1072465152-1.jpg",
+      "tags": [
+        "Bitcoin",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Why Evernorth needed 20 million more XRP just to stand still",
+      "source": "CryptoSlate",
+      "date": "2026-12-19",
+      "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+      "summary": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind tho…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp",
+      "tags": [
+        "Regulation",
+        "Altcoins"
+      ]
+    },
+    {
+      "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+      "source": "CryptoSlate",
+      "date": "2026-12-19",
+      "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+      "summary": "Aave’s proposed rate changes and Morpho Blue’s fee switch show how pool administrators can reshape returns after users deposit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
+      "tags": [
+        "DeFi",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "source": "CryptoSlate",
+      "date": "2026-12-19",
+      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+      "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp",
+      "tags": [
+        "Stablecoins",
+        "Regulation",
+        "Web3",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Russia could reverse months of USDT tax charges under new legislation",
+      "source": "CryptoSlate",
+      "date": "2026-12-19",
+      "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
+      "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp",
+      "tags": [
+        "Stablecoins",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+      "source": "The Defiant",
+      "date": "2026-12-19",
+      "url": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+      "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/cdc4dce474e31ade6c637ea131bbf2f95b2cad0a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "tags": [
+        "Ethereum",
+        "Security",
+        "Web3",
+        "Markets"
+      ]
+    },
+    {
+      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+      "source": "The Defiant",
+      "date": "2026-12-19",
+      "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+      "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f3afc214cf29dcb40ccea1e1087d5332f355cc5c-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "tags": [
+        "Crypto"
+      ]
+    },
+    {
+      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+      "source": "The Defiant",
+      "date": "2026-12-19",
+      "url": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+      "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/3bd5e21135fff156c1cc1f470ccc865b47d552b1-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+      "source": "The Defiant",
+      "date": "2026-12-19",
+      "url": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+      "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d5029de387dd8606ac1d1f4a0c56f859c3787495-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
@@ -29,7 +151,7 @@
       ]
     },
     {
-      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "source": "CoinDesk",
       "date": "2026-12-18",
       "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
@@ -48,17 +170,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/1d87eabe2ada7e5c5fb5014805876879c803feba-3388x2472.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "tags": [
         "Crypto"
-      ]
-    },
-    {
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "source": "CoinDesk",
-      "date": "2026-12-18",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "summary": "",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/8527c90ca414af266c959c9ac4185d9a616d524a-1152x648.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "tags": [
-        "Bitcoin"
       ]
     },
     {
@@ -178,111 +289,6 @@
       ]
     },
     {
-      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-      "source": "The Block",
-      "date": "2026-12-18",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-      "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
-      "source": "CryptoSlate",
-      "date": "2026-12-18",
-      "url": "https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
-      "summary": "A higher rate can lift refinancing costs, while a stronger yen can raise the dollar cost of repaying unhedged debt sooner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-yen-debt-tension.webp",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
-      "source": "CryptoSlate",
-      "date": "2026-12-18",
-      "url": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
-      "summary": "A proposed validator vote would cover blocks with a qualifying proof and their verified ancestors, while new deposits would still need secure signatures and a live network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get T…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-linked-settlement-proof.webp",
-      "tags": [
-        "Exchanges",
-        "Altcoins",
-        "Security"
-      ]
-    },
-    {
-      "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
-      "source": "CryptoSlate",
-      "date": "2026-12-18",
-      "url": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
-      "summary": "Some KuCoin Global withdrawals can qualify if they are needed to end a covered relationship by Jan. 7, and receiving providers may still restrict transfers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in y…",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/kucoin-withdrawal-shutter.webp",
-      "tags": [
-        "Regulation"
-      ]
-    },
-    {
-      "title": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management",
-      "source": "CryptoSlate",
-      "date": "2026-12-18",
-      "url": "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
-      "summary": "The Hong Kong fund’s September balances put the focus on what investors pay and how they buy the same strategy through different channels. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tokenized-etf-dealing-route.webp",
-      "tags": [
-        "Regulation"
-      ]
-    },
-    {
-      "title": "Starknet Foundation Plans Larger Validator Delegations",
-      "source": "The Defiant",
-      "date": "2026-12-18",
-      "url": "https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations",
-      "summary": "Current recipients in the program will have to reapply, and selected validators could take up to 15% of their delegators’ staking rewards.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0ad5cbccba22c13ee5fce05cf73e5c3708a5430e-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "tags": [
-        "DeFi",
-        "Layer 2"
-      ]
-    },
-    {
-      "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
-      "source": "The Defiant",
-      "date": "2026-12-18",
-      "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
-      "summary": "One Reuters source described the target as supplier planning guidance, not a delivery forecast. A shortage of high-speed memory could keep Huawei from reaching it.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/03fc0b9726f021028bef1218d451541ead5f6b82-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Chainflip Says Deposits and Withdrawals Are Back",
-      "source": "The Defiant",
-      "date": "2026-12-18",
-      "url": "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back",
-      "summary": "The cross-chain exchange says it reconnected Bitcoin and Ethereum after the November vault hack. Its own swaps remain paused as it waits for liquidity providers to return.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e98b76484beb0f2d57c47b12cc66d54947b77310-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "DeFi",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
-      "source": "The Defiant",
-      "date": "2026-12-18",
-      "url": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
-      "summary": "The ruling parties’ proposal would drop the beneficiary-by-beneficiary filing under Japan’s Inheritance Tax Act for qualifying trusts, removing one obstacle to circulating yen stablecoins on public blockchains.",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d24a9983df188737d65806a6101a273a85455e16-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "tags": [
-        "Stablecoins"
-      ]
-    },
-    {
       "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
       "source": "NewsBTC",
       "date": "2026-12-18",
@@ -306,50 +312,49 @@
       ]
     },
     {
-      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
       "source": "Bitcoin Magazine",
-      "date": "2026-12-17",
-      "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-      "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins cove…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/CleanSpark-Signs-6.6-Billion-Data-Center-Lease-as-Bitcoin-Miner-Pivots-to-Compute.jpg",
+      "date": "2026-12-18",
+      "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
+      "summary": "&#9654; Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: The Real Endgame Behind the AI and Q…",
+      "image": "https://img.youtube.com/vi/192E5RG-slE/hqdefault.jpg",
+      "tags": [
+        "Bitcoin",
+        "AI"
+      ]
+    },
+    {
+      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-18",
+      "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+      "summary": "&#9654; Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Inst…",
+      "image": "https://img.youtube.com/vi/ZpCY6NFZQpQ/hqdefault.jpg",
       "tags": [
         "Bitcoin"
       ]
     },
     {
-      "title": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
+      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
       "source": "Bitcoin Magazine",
-      "date": "2026-12-17",
-      "url": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
-      "summary": "Bitcoin Magazine Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself Onramp’s year-end report said the five sources of support that weakened in 2026 were never features of bitcoin itself, and it forecast “the largest theft in human history” in 202…",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Onramp-Says-Bitcoins-68-Drop-Came-From-Weak-Support-Around-It-Not-Bitcoin-Itself.jpg",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
-      "source": "NewsBTC",
-      "date": "2026-12-17",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
-      "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb-750x422.jpg",
+      "date": "2026-12-18",
+      "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+      "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consen…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
       "tags": [
         "Bitcoin",
         "Markets"
       ]
     },
     {
-      "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
-      "source": "NewsBTC",
-      "date": "2026-12-17",
-      "url": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
-      "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/21shares-hyperliquid-hype-holdings-featured-37ee5b427f1f-750x422.jpg",
+      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+      "source": "Bitcoin Magazine",
+      "date": "2026-12-18",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "summary": "Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography. This post Bitcoin Developers Publish Waystone Proposal to Up…",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg",
       "tags": [
-        "Regulation",
-        "Exchanges",
-        "Web3"
+        "Bitcoin"
       ]
     }
   ]
