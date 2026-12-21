@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2026-12-20
+# MonsterBroker · Radar cripto · 2026-12-21
 
 **Radar cripto**
 
@@ -8,59 +8,59 @@
 
 ## Noticias
 
-- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-20 · `Bitcoin` `DeFi` `Regulation` `Web3`
+- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-21 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- **[Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-20 · `Crypto`
-  Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.
-- **[Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-20 · `Ethereum` `Web3`
-  Developers have scheduled two upgrades for the Hegótá fork next year
-- **[Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-20 · `Crypto`
-  Investors 40 and above make up about 80 percent of crypto holdings in Korea.
-- **[Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later](https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/)** — CryptoSlate · 2026-12-20 · `Exchanges` `Security`
-  Binance says it committed company funds to back affected balances after the Oct. 29 breach, and it reopened withdrawals in phases. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows](https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/)** — CryptoSlate · 2026-12-20 · `Bitcoin` `Regulation`
-  The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss](https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/)** — CryptoSlate · 2026-12-20 · `Bitcoin` `Exchanges`
-  Selling Bitcoin on Coinbase could become much more complicated for some Americans next year, even those who&#039;ve used the exchange for years. Starting Jan. 1, 2027, new federal tax rules will require crypto brokers to collect money from certain customers when they sell their…
-- **[AI cut the cost of converting a batch of images from $6.23 to 34 cents](https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/)** — CryptoSlate · 2026-12-20 · `AI`
-  TinkerBench shows how a specialist can lower the cost of converting images and why the savings depend on quality and volume. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Tornado Cash Net Outflows Hit $118 Million After Warning](https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning)** — The Defiant · 2026-12-20 · `Ethereum`
-  About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner.
-- **[EU Escalates MiCA Cases Against Poland and Romania](https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania)** — The Defiant · 2026-12-20 · `Regulation`
-  The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court.
-- **[OpenAI’s Astra Fails More Often in Stop-Warning Tests](https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests)** — The Defiant · 2026-12-20 · `Crypto`
-  GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed.
-- **[OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture](https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture)** — The Defiant · 2026-12-20 · `Crypto`
-  The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks.
-- **[Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020](https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/)** — NewsBTC · 2026-12-20 · `Bitcoin` `Exchanges` `Web3`
-  Bitcoin coins untouched for more than six months moved in record volume since 2020. Wallet migration and exchange flows complicate the selling story.
-- **[BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019](https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/)** — NewsBTC · 2026-12-20 · `Bitcoin` `Exchanges` `Altcoins` `Markets`
-  BNB’s link with Binance flows reached a record 0.81 on December 18. Exchange flows remain negative even though Binance’s tracked Bitcoin holdings are close to their peak.
-- **[Bithumb’s XRP Reserves Drop by 190 Million in Just 59 Days](https://www.newsbtc.com/altcoin-news/bithumb-xrp-reserves-190-million/)** — NewsBTC · 2026-12-20 · `Exchanges` `Altcoins` `Web3`
-  Bithumb’s XRP balance is back near its October 2025 level. Fresh exchange wallet data shows that the fall is concentrated on Bithumb rather than occurring equally across South Korea’s largest exchanges.
-- **[Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)** — CoinDesk · 2026-12-19 · `Bitcoin` `Ethereum` `Markets`
-- **[Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197)** — The Block · 2026-12-19 · `Bitcoin` `Web3`
-  In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
-- **[Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million)** — CoinDesk · 2026-12-19 · `Crypto`
-- **[Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)** — CoinDesk · 2026-12-19 · `Bitcoin` `Stablecoins`
-- **[Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027](https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027)** — Decrypt · 2026-12-19 · `Ethereum` `Layer 2` `Web3`
-  Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.
-- **[Canton Network activates post-quantum signatures 11 days after fast-tracking rollout](https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221)** — The Block · 2026-12-19 · `Web3`
-  Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.
-- **[Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits](https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225)** — The Block · 2026-12-19 · `DeFi` `Security` `Web3`
-  The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.
-- **[Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215)** — The Block · 2026-12-19 · `Ethereum` `Security`
-  Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.
-- **[America’s Energy Bottleneck is Forcing a Race for the Arctic](https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic)** — Bitcoin Magazine · 2026-12-19 · `Bitcoin`
-  &#9654; Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arct…
-- **[Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum)** — Bitcoin Magazine · 2026-12-19 · `Bitcoin`
-  &#9654; Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin…
-- **[Bitcoin’s year in summary: More pain, less gain](https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain)** — CoinDesk · 2026-12-18 · `Bitcoin`
-- **[North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI](https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi)** — Decrypt · 2026-12-18 · `Security`
-  The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.
-- **[Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas](https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas)** — Decrypt · 2026-12-18 · `AI`
-  The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.
-- **[Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'](https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend)** — Decrypt · 2026-12-18 · `Bitcoin`
-  Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.
-- **[Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days](https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/)** — NewsBTC · 2026-12-18 · `Regulation` `Altcoins`
-  Forward Industries held 8.48 million SOL and equivalents as of December 11, but its treasury value fell by more than half since September. Its $548 million annual loss and new loan terms reveal the cost of the downturn.
+- **[Bitcoin developers propose new ways to protect BTC without retiring existing security](https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security)** — CoinDesk · 2026-12-21 · `Bitcoin`
+- **[Ethereum plans to suspend security penalty over quantum attack concerns](https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns)** — CoinDesk · 2026-12-21 · `Ethereum` `Security`
+- **[Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.](https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree)** — CoinDesk · 2026-12-21 · `Exchanges`
+- **[Live updates: Bitcoin is heading for its first-ever back-to-back annual loss](https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss)** — CoinDesk · 2026-12-21 · `Bitcoin`
+- **[Aptos community approves post-quantum signatures with 100% support](https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-21 · `Altcoins` `Web3`
+  AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.
+- **[Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M](https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-21 · `Bitcoin`
+  Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.
+- **[Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards](https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-21 · `Crypto`
+  The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.
+- **[Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase](https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase)** — Decrypt · 2026-12-21 · `Ethereum` `Regulation`
+  Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.
+- **[Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?](https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move)** — Decrypt · 2026-12-21 · `Bitcoin`
+  Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?
+- **['An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase](https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase)** — Decrypt · 2026-12-21 · `Bitcoin`
+  Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.
+- **[Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote](https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote)** — Decrypt · 2026-12-21 · `Regulation`
+  Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.
+- **[Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks](https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325)** — The Block · 2026-12-21 · `Security`
+  Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.
+- **[Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more](https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324)** — The Block · 2026-12-21 · `Bitcoin` `Regulation` `Markets`
+  The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for ap…
+- **[Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying](https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310)** — The Block · 2026-12-21 · `Ethereum` `DeFi`
+  Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.
+- **[MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs](https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292)** — The Block · 2026-12-21 · `Stablecoins`
+  MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.
+- **[Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%](https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds)** — Bitcoin Magazine · 2026-12-21 · `Bitcoin`
+  Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 reached a record 60% as of Sunday, up from about one in three the week before. This post Bitw…
+- **[Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC](https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million)** — Bitcoin Magazine · 2026-12-21 · `Bitcoin`
+  Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion. This pos…
+- **[Bitcoin Price Falls Below $45,000 as Weekend Rally Fades](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend)** — Bitcoin Magazine · 2026-12-21 · `Bitcoin` `Markets`
+  Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday…
+- **[Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase](https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551)** — Bitcoin Magazine · 2026-12-21 · `Bitcoin`
+  Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a&#160;Form 8-K&#160;filed Monday, tripling the…
+- **[Tether’s $55 million USDT wind-down reveals a growing liquidity divide](https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/)** — CryptoSlate · 2026-12-21 · `DeFi` `Stablecoins`
+  About $55 million in USDT remained on Dec. 20, and two local pools show how differently the alternatives trade. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC](https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/)** — CryptoSlate · 2026-12-21 · `Bitcoin`
+  Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average, according to its Dec. 21 fi…
+- **[Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?](https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/)** — CryptoSlate · 2026-12-21 · `Ethereum`
+  Zilliqa expects one-for-one Ethereum claims to open around Jan. 4, while balances stuck in smart contracts face manual review. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit](https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/)** — CryptoSlate · 2026-12-21 · `Regulation`
+  A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Aero Overtakes PancakeSwap in 30-Day Spot DEX Volume](https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume)** — The Defiant · 2026-12-21 · `DeFi` `Layer 2` `Markets`
+  Uniswap ranked first, while trading on Base accounted for about three-quarters of Aero’s volume.
+- **[EU to Review Nvidia’s $12.9 Billion Hugging Face Deal](https://thedefiant.io/frontier/regulation/eu-to-review-nvidia-s-12-9-billion-hugging-face-deal)** — The Defiant · 2026-12-21 · `Crypto`
+  Nvidia itself asked Brussels to take the case. The chipmaker cannot close the deal until the European Commission clears it.
+- **[Chainflip Restarts Cross-Chain Swaps After Vault Hack](https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack)** — The Defiant · 2026-12-21 · `Exchanges` `Security`
+  The exchange dropped its temporary SwapKit routing and lifted its $10,000 swap cap. Recovery fund enrollment is still slated for January.
+- **[Swift Reiterates Blockchain Ledger Is Ready for Early Use](https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use)** — The Defiant · 2026-12-21 · `Crypto`
+  On Nov. 25, Swift said 17 institutions had already used the ledger. Its year-end review did not announce wider access.
+- **[Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant](https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-resistance-92-percent/)** — NewsBTC · 2026-12-21 · `Bitcoin` `Exchanges` `Web3`
+  Every Coinbase Bitcoin cold wallet now uses single-use keys. The exchange still has 8% of its stored BTC left to migrate by January 19, 2027.
+- **[MoonPay Visa Cards Will Let Users Spend USDC, USDT and PYUSD](https://www.newsbtc.com/crypto-news/moonpay-visa-cards-usdc-usdt-pyusd/)** — NewsBTC · 2026-12-21 · `Stablecoins`
+  MoonPay has tapped two former Kulipa executives to help run its Visa card business. For workers paid in stablecoins, the big question is whether they’ll need a separate top-up.
