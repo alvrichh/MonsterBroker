@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2026-12-24
+# MonsterBroker · Radar cripto · 2026-12-25
 
 **Radar cripto**
 
@@ -8,18 +8,38 @@
 
 ## Noticias
 
-- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-24 · `Bitcoin` `DeFi` `Regulation` `Web3`
+- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-25 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- **[Live updates: Bitcoin makes Christmas push for $50,000](https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000)** — CoinDesk · 2026-12-24 · `Bitcoin`
-- **[Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next](https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next)** — CoinDesk · 2026-12-24 · `Bitcoin`
-- **[Experimental crypto projects are ditching decimals to let miners train AI](https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai)** — CoinDesk · 2026-12-24 · `AI`
-- **[A proposed bitcoin quantum fix could take more than 1% of small balances in fees](https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees)** — CoinDesk · 2026-12-24 · `Bitcoin`
-- **[Russia’s largest bank Sberbank rolls out crypto trading](https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-24 · `Bitcoin` `Ethereum` `Web3` `Markets`
-  Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.
-- **[US Treasury finalizes rules for state oversight of stablecoins](https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-24 · `Stablecoins` `Regulation`
-  Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.
-- **[Bitcoin, Asian stocks find Christmas cheer in US-China trade truce](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-24 · `Bitcoin`
-  Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.
+- **[Coinbase exploited for $80 million after attacker identifies bug at crypto exchange](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million)** — CoinDesk · 2026-12-25 · `Exchanges` `Security`
+- **[The SEC is breaking down the barriers between Wall Street and crypto](https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto)** — CoinDesk · 2026-12-25 · `Regulation`
+- **[Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients)** — CoinDesk · 2026-12-25 · `Bitcoin` `Markets`
+- **[Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target](https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target)** — CoinDesk · 2026-12-25 · `Altcoins`
+- **[Coinbase confirms exploit on Christmas, says user funds safe](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-25 · `Exchanges` `Security`
+  Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.
+- **[Bitcoin taps $50K for first time in 2 weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-25 · `Bitcoin` `Markets`
+  Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
+- **[Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2026-12-25 · `Bitcoin` `Regulation` `Markets`
+  US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.
+- **[The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder](https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp)** — Decrypt · 2026-12-25 · `Regulation` `Altcoins`
+  Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.
+- **[Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761)** — The Block · 2026-12-25 · `Crypto`
+  Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.
+- **[Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas)** — Bitcoin Magazine · 2026-12-25 · `Bitcoin`
+  &#9654; Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green .
+- **[Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140](https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/)** — CryptoSlate · 2026-12-25 · `Bitcoin`
+  At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[US regulator rethinks stablecoin rule that could make some business models financially unviable](https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/)** — CryptoSlate · 2026-12-25 · `Stablecoins` `Regulation`
+  The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US bankin…
+- **[The US government is now DeFi’s toughest competitor](https://cryptoslate.com/defi-us-government-competition/)** — CryptoSlate · 2026-12-25 · `DeFi`
+  For a brief period in the summer of 2020, some of the most lucrative opportunities in finance involved vegetables. People moved tens and hundreds of millions of dollars between experimental DeFi projects named after yams, sushi, and other assorted foodstuffs, buying tokens that…
+- **[XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak](https://www.newsbtc.com/news/ripple/xrp-exchange-reserves-52-million/)** — NewsBTC · 2026-12-25 · `Exchanges` `Altcoins`
+  XRP broke a run of 507 hourly closes below $0.83. Sellers still led 55% of the day’s spot volume on Binance.
+- **[Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test](https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/)** — NewsBTC · 2026-12-25 · `Bitcoin` `Markets`
+  Bitcoin gained $4,150 in four days. A moving line on the chart explains why buyers have less room for a pullback than it seems.
+- **[Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes](https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/)** — NewsBTC · 2026-12-25 · `Bitcoin` `Exchanges` `Markets`
+  More bitcoin traded on Binance in the minute BTC broke $50,000 than in the first half of the hour. Nine minutes later, the rally had given up the level.
+- **[Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week](https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/)** — NewsBTC · 2026-12-25 · `Bitcoin` `Ethereum` `Regulation`
+  Bitcoin funds needed $274.1 million just to break even for the week. A single Grayscale fund gave Ethereum ETFs a $9.2 million lead.
 - **[The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market](https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market)** — Decrypt · 2026-12-24 · `Altcoins` `Markets`
   Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.
 - **[Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage](https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121)** — The Block · 2026-12-24 · `Stablecoins` `Regulation` `Markets`
@@ -28,12 +48,6 @@
   In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets
 - **[Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect](https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/)** — CryptoSlate · 2026-12-24 · `Stablecoins`
   CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Figure wants robots to learn around the clock but humans may remain the limiting factor](https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/)** — CryptoSlate · 2026-12-24 · `Crypto`
-  A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears](https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/)** — CryptoSlate · 2026-12-24 · `Bitcoin` `Exchanges` `Markets`
-  Bitcoin jumped from about $45,500 to $49,500 in two hours on Dec. 22 as Anthropic&#039;s cryptography notes spread among traders. More than half of the gain was gone by Dec. 23, when Bitcoin traded near $47,000. Estimates of the bearish bets that exchanges liquidated run from at…
-- **[Ripple brings forward XRP’s quantum security plans by a year](https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/)** — CryptoSlate · 2026-12-24 · `Exchanges` `Altcoins`
-  Ripple and the XRP Ledger Foundation target a 2027 transition, while Bitwise, Franklin and Grayscale all name Coinbase Custody in fund disclosures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
 - **[Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack](https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack)** — The Defiant · 2026-12-24 · `Crypto`
   The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks.
 - **[DTCC Says Over 100 Securities Are Eligible for Tokenization](https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization)** — The Defiant · 2026-12-24 · `Web3`
@@ -42,25 +56,11 @@
   Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1.
 - **[Dutch Court Bans Sales of Certain Meta AI Glasses](https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses)** — The Defiant · 2026-12-24 · `Regulation` `AI`
   The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them.
-- **[Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?](https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-2027-outlook/)** — NewsBTC · 2026-12-24 · `Bitcoin` `Regulation` `Markets`
-  BlackRock took in $58.7 million in a day. The rest of the US Bitcoin ETF market lost $38.9 million. A change in futures prices could bring a different buyer back.
-- **[Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless](https://www.newsbtc.com/bitcoin-news/bitcoin-options-christmas-expiry/)** — NewsBTC · 2026-12-24 · `Bitcoin`
-  Bitcoin could reach $50,000 on Christmas morning and still leave most call buyers empty-handed. A half-hour average decides who gets paid.
-- **[Algorand Price Gains 12.6% in a Week. Why Is 11 Cents So Hard to Break?](https://www.newsbtc.com/altcoin-news/algorand-price-algo-11-cents/)** — NewsBTC · 2026-12-24 · `Stablecoins` `Markets`
-  The Algorand price rose 12.6% in a week but lost 11 cents on three separate days. Spot volume and a $10 million stablecoin rebound offer clues to the next move.
-- **[Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?](https://www.newsbtc.com/altcoin-news/pepe-price-whale-transfer-short-sellers/)** — NewsBTC · 2026-12-24 · `Markets`
-  The Pepe price lost $0.000004 after a 416 billion PEPE transfer. Short sellers are paying to stay in the trade, but longs took 75% of liquidations.
-- **[From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works](https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works)** — Decrypt · 2026-12-23 · `Web3` `Markets`
-  A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.
-- **[Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'](https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever)** — Decrypt · 2026-12-23 · `Crypto`
-  Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).
-- **[Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room](https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room)** — Decrypt · 2026-12-23 · `Altcoins`
-  Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.
-- **[‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632)** — The Block · 2026-12-23 · `AI`
-  US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.
-- **[Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more](https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621)** — The Block · 2026-12-23 · `Bitcoin` `Stablecoins` `Web3`
-  In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.
-- **[New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin](https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond)** — Bitcoin Magazine · 2026-12-23 · `Bitcoin`
-  Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin firs…
-- **[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/en/2026/12/23/ethbench)** — Ethereum Foundation · 2026-12-23 · `Ethereum` `Web3` `AI`
-  Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clients. AI is here, and the ability to cont…
+- **[The Best AI Large Language Models of 2026](https://decrypt.co/385403/best-ai-large-language-models-2026)** — Decrypt · 2026-12-24 · `AI`
+  From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.
+- **[Decrypt's Top 10 WTF Moments in Crypto and Tech 2026](https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026)** — Decrypt · 2026-12-24 · `Bitcoin` `AI`
+  From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.
+- **[The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672)** — The Block · 2026-12-24 · `Stablecoins` `Regulation` `Markets`
+  Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.
+- **[How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays)** — Bitcoin Magazine · 2026-12-24 · `Bitcoin`
+  &#9654; Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared…
