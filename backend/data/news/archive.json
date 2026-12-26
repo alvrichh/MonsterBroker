@@ -1,7 +1,78 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "count": 3000,
   "items": [
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "source": "CoinDesk",
+      "date": "2026-12-26",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Bitcoin",
+        "AI"
+      ]
+    },
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "source": "CoinDesk",
+      "date": "2026-12-26",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/45bd70524d61b09f3e29c0a4638fa8c78bc20f99-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "source": "Cointelegraph",
+      "date": "2026-12-26",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
+      "source": "CryptoSlate",
+      "date": "2026-12-26",
+      "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+      "summary": "Short-term holders gained $45 million on Christmas Day, offsetting only a fifth of the losses on older coins. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-underwater.webp",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "source": "CryptoSlate",
+      "date": "2026-12-26",
+      "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+      "summary": "BlackRock and Fidelity took in almost all of Thursday’s inflows as nine other funds reported zero net flows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
+      "tags": [
+        "Bitcoin",
+        "Regulation"
+      ]
+    },
+    {
+      "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+      "source": "CryptoSlate",
+      "date": "2026-12-26",
+      "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+      "summary": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and sell price exposure through ordinary stoc…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/night-market-spotlights.webp",
+      "tags": [
+        "Bitcoin",
+        "Regulation",
+        "Exchanges",
+        "Markets"
+      ]
+    },
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
@@ -17,7 +88,7 @@
       ]
     },
     {
-      "title": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
       "source": "CoinDesk",
       "date": "2026-12-25",
       "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -272,6 +343,182 @@
       "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/aave-revenue-record-8a3d4078390c-750x422.jpg",
       "tags": [
         "DeFi"
+      ]
+    },
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "source": "CoinDesk",
+      "date": "2026-12-25",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Bitcoin",
+        "AI"
+      ]
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "source": "CoinDesk",
+      "date": "2026-12-25",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "summary": "",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc65ca1d208b82fa90937e6e870123016585781c-4672x3096.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "tags": [
+        "Security",
+        "AI"
+      ]
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "source": "Cointelegraph",
+      "date": "2026-12-25",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+      "tags": [
+        "Ethereum",
+        "Security",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "source": "Cointelegraph",
+      "date": "2026-12-25",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg",
+      "tags": [
+        "Bitcoin",
+        "Web3"
+      ]
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "source": "Cointelegraph",
+      "date": "2026-12-25",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
+      "tags": [
+        "Bitcoin",
+        "Markets"
+      ]
+    },
+    {
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "source": "Decrypt",
+      "date": "2026-12-25",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg",
+      "tags": [
+        "Markets"
+      ]
+    },
+    {
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "source": "Decrypt",
+      "date": "2026-12-25",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
+      "tags": [
+        "Security",
+        "AI"
+      ]
+    },
+    {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "source": "The Block",
+      "date": "2026-12-25",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg",
+      "tags": [
+        "Bitcoin",
+        "Exchanges",
+        "Security",
+        "Markets"
+      ]
+    },
+    {
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "source": "The Block",
+      "date": "2026-12-25",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg",
+      "tags": [
+        "Markets"
+      ]
+    },
+    {
+      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+      "summary": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-closed-gate.webp",
+      "tags": [
+        "Altcoins"
+      ]
+    },
+    {
+      "title": "Finland’s plan to automate crypto taxes has one big problem",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+      "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on Finnish exchanges, but it…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/finland-crypto-tax-roll.webp",
+      "tags": [
+        "Exchanges"
+      ]
+    },
+    {
+      "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+      "summary": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp",
+      "tags": [
+        "Exchanges",
+        "Security"
+      ]
+    },
+    {
+      "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+      "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-output-sediment.webp",
+      "tags": [
+        "Bitcoin"
+      ]
+    },
+    {
+      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+      "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which handles everything from cro…",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-congress-committee-microphone.webp",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+      "source": "CryptoSlate",
+      "date": "2026-12-25",
+      "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+      "summary": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-kite-tether.webp",
+      "tags": [
+        "Bitcoin"
       ]
     },
     {
@@ -34759,251 +35006,6 @@
         "Exchanges",
         "Security",
         "Web3"
-      ]
-    },
-    {
-      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-      "source": "Cointelegraph",
-      "date": "2026-11-30",
-      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg",
-      "tags": [
-        "Markets"
-      ]
-    },
-    {
-      "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
-      "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-      "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-      "summary": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "AI"
-      ]
-    },
-    {
-      "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
-      "summary": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png",
-      "tags": [
-        "Regulation",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
-      "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ]
-    },
-    {
-      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-      "summary": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-      "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
-      "summary": "Fear spread over the holiday weekend that “crypto is cracked” culminating in the stealth CIRG launch—but do the concerns have any merit?",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-      "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png",
-      "tags": [
-        "Bitcoin",
-        "Exchanges"
-      ]
-    },
-    {
-      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-      "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/rusi-royal-united-services-institute-decrypt-style-gID_7.jpg",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "source": "Decrypt",
-      "date": "2026-11-30",
-      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-      "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg",
-      "tags": [
-        "Exchanges",
-        "Markets"
-      ]
-    },
-    {
-      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
-      "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/anne-nygard-x07ELaNFt34-unsplash-scaled.jpg",
-      "tags": [
-        "Bitcoin",
-        "AI"
-      ]
-    },
-    {
-      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-      "summary": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940321.jpg",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
-      "summary": "Settlement is expected this week, and the acquired tokens start unlocking in September 2027.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1310249334-scaled.jpg",
-      "tags": [
-        "Crypto"
-      ]
-    },
-    {
-      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
-      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/guerrillabuzz-cuK9BLM_mAQ-unsplash-scaled.jpg",
-      "tags": [
-        "DeFi",
-        "Regulation",
-        "Altcoins"
-      ]
-    },
-    {
-      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
-      "summary": "Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/image-10.png",
-      "tags": [
-        "Ethereum",
-        "Regulation",
-        "AI"
-      ]
-    },
-    {
-      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2297777280-scaled-e1796047628916.jpg",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ]
-    },
-    {
-      "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
-      "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1321755029-scaled-e1796038018634.jpg",
-      "tags": [
-        "Bitcoin"
-      ]
-    },
-    {
-      "title": "DeFi Basics",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
-      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-8.png",
-      "tags": [
-        "DeFi",
-        "Security",
-        "Web3"
-      ]
-    },
-    {
-      "title": "LayerZero developing hash-based prover to add second post-quantum path",
-      "source": "The Block",
-      "date": "2026-11-30",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
-      "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/high-resolution-169-1920x1080-cinematic.jpg",
-      "tags": [
-        "Crypto"
       ]
     }
   ]
