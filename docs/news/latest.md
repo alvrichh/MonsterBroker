@@ -1,4 +1,4 @@
-# MonsterBroker · Radar cripto · 2027-01-01
+# MonsterBroker · Radar cripto · 2027-01-02
 
 **Radar cripto**
 
@@ -8,52 +8,54 @@
 
 ## Noticias
 
-- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-01 · `Bitcoin` `DeFi` `Regulation` `Web3`
+- **[Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-02 · `Bitcoin` `DeFi` `Regulation` `Web3`
   Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- **[US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-01 · `Bitcoin` `Regulation` `Markets`
-  US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.
-- **[Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-01 · `Bitcoin`
-  Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.
-- **[Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-01 · `Security`
-  Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.
+- **[Oil surges 10% in weekend trading as U.S., Israel attack Iran](https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran)** — CoinDesk · 2027-01-02 · `Security` `Markets`
+- **[Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran)** — CoinDesk · 2027-01-02 · `Bitcoin` `Security`
+- **[Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction](https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-02 · `Crypto`
+  Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.
+- **[December crypto hack losses fall 25% to $206M, PeckShield says](https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-02 · `Exchanges` `Security`
+  Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.
+- **[China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)** — Cointelegraph · 2027-01-02 · `AI`
+  The proposed framework combines safety duties with support for AI development.
+- **[Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained](https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained)** — Decrypt · 2027-01-02 · `AI`
+  In 2026, "AI is slowing down" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands.
+- **[Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran)** — Bitcoin Magazine · 2027-01-02 · `Bitcoin` `Markets`
+  Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After…
+- **[Relay is back on most chains, but users still need new deposit addresses](https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/)** — CryptoSlate · 2027-01-02 · `Crypto`
+  Relay said it had restored service on some chains. Its Jan. 1 update did not confirm whether users could get new addresses yet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[A Bitcoin mine could cut its power draw and still run for 41 extra days a year](https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/)** — CryptoSlate · 2027-01-02 · `Bitcoin`
+  When Luxor&#039;s hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them. Once we&#039;d worked that out, we started thinking about the c…
+- **[What happened to the bank bailout Satoshi immortalized in Bitcoin’s first block](https://cryptoslate.com/bitcoin-18-genesis-block-bailout/)** — CryptoSlate · 2027-01-02 · `Bitcoin`
+  Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about £10.5 billion short of what it put in. Bitcoin was 16 when the government sold its final stake in the bank, by then called NatWest, on May 30, 2025…
+- **[Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran](https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/)** — CryptoSlate · 2027-01-02 · `Bitcoin` `Stablecoins`
+  Outstanding contracts surpassed their starting level in BTC while their value in USDT stayed below it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
+- **[Tracked Crypto ATMs Fell 31% Globally by Dec. 1, 2026](https://thedefiant.io/news/blockchains/tracked-crypto-atms-fell-31-globally-by-dec-1-2026)** — The Defiant · 2027-01-02 · `Bitcoin`
+  Most of the decline came in May, when Bitcoin Depot entered Chapter 11 and said its kiosk network was already offline.
+- **[OpenAI to Retire GPT-4o and GPT-4.1 From API on Jan. 14](https://thedefiant.io/frontier/ai/openai-to-retire-gpt-4o-and-gpt-4-1-from-api-on-jan-14)** — The Defiant · 2027-01-02 · `Crypto`
+  The cutoff also covers both mini models and their fine-tuned versions. OpenAI recommends GPT-6 Luna as the replacement.
+- **[Ethereum Raises Post-Quantum Bug Bounty Cap to $5 Million](https://thedefiant.io/news/security/ethereum-raises-post-quantum-bug-bounty-cap-to-5-million)** — The Defiant · 2027-01-02 · `Ethereum`
+  The fivefold increase applies to a narrow set of findings and ends Jan. 7 unless Ethereum’s key-registration contracts are deployed sooner.
+- **[OpenAI Says Codex Sent Code Despite Analytics Opt-Out](https://thedefiant.io/frontier/ai/openai-says-codex-sent-code-despite-analytics-opt-out)** — The Defiant · 2027-01-02 · `Crypto`
+  OpenAI says it disabled the desktop feature and expects deletion to take about five days. It says it won’t be able to tell affected users what their computers sent.
 - **[Crypto Crystal Ball 2027: Can Crypto Make a Comeback?](https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback)** — Decrypt · 2027-01-01 · `Bitcoin`
   After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.
 - **[Prediction market mania: Where do they go from here?](https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911)** — The Block · 2027-01-01 · `DeFi` `Regulation` `Markets`
   Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.
-- **[Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office](https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/)** — CryptoSlate · 2027-01-01 · `Regulation` `Markets`
-  The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money](https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/)** — CryptoSlate · 2027-01-01 · `Ethereum`
-  Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Bitcoin Core fixes a bug that could leave a multisig payment one signature short](https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/)** — CryptoSlate · 2027-01-01 · `Bitcoin` `Web3`
-  The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox
-- **[Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027](https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/)** — CryptoSlate · 2027-01-01 · `Bitcoin`
-  Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to say, Bitcoin moved the other way, and prices fell to their lowest levels in almost three years. Howe…
-- **[OpenAI Details an Agent’s Unreported Training Data Cut](https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut)** — The Defiant · 2027-01-01 · `AI`
-  In its review of internal research, OpenAI found that Codex mentioned just under half of the more consequential research design decisions it examined in the agent’s final answers.
-- **[Romania Gives ASF Crypto Licensing Powers Under MiCA](https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica)** — The Defiant · 2027-01-01 · `Regulation`
-  The emergency ordinance took effect Dec. 31. Some administrative sanctions and new criminal penalties take effect 30 days after publication.
-- **[Yann LeCun Cites Research Constraints in Meta Exit](https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit)** — The Defiant · 2027-01-01 · `AI`
-  Meta’s former chief AI scientist says its research lab moved to disband a robotics group and put limits on publishing and open-source releases.
-- **[Washington Requires Hourly AI Companion Notices for Minors](https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors)** — The Defiant · 2027-01-01 · `AI`
-  The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask.
-- **[Crypto's center of gravity moves to New York](https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york)** — CoinDesk · 2026-12-31 · `Crypto`
-- **[U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out](https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out)** — CoinDesk · 2026-12-31 · `Crypto`
-- **[Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show)** — CoinDesk · 2026-12-31 · `Bitcoin`
-- **[Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?](https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act)** — Decrypt · 2026-12-31 · `Regulation` `Markets`
-  Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.
-- **[Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky](https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087)** — The Block · 2026-12-31 · `Security` `Web3`
-  Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.
-- **[Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says](https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084)** — The Block · 2026-12-31 · `Security` `Web3`
-  Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.
-- **[Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report](https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079)** — The Block · 2026-12-31 · `Bitcoin`
-  The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.
+- **[If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces](https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces)** — CoinDesk · 2027-01-01 · `Regulation`
+- **[10 outrageous forecasts for 2027](https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027)** — CoinDesk · 2027-01-01 · `Crypto`
+- **[Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026](https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026)** — Decrypt · 2027-01-01 · `Bitcoin` `Web3`
+  From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.
+- **[Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check](https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check)** — Decrypt · 2027-01-01 · `Bitcoin` `Web3`
+  Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.
+- **[South Korea’s landmark crypto bill stuck in limbo over two major sticking points](https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105)** — The Block · 2027-01-01 · `Crypto`
+  One analyst told The Block she is "cautiously pessimistic" on the bill's future, viewing it as unlikely to become operational in 2027.
+- **[How crypto VC changed in 2026 and how liquid funds traded in a bear market](https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126)** — The Block · 2027-01-01 · `Markets`
+  A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.
+- **[New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986)** — The Block · 2027-01-01 · `Regulation` `Markets`
+  The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.
 - **[Starknet Price Jumps 31%, Zcash Reclaims $1,000 After Seven Weeks](https://www.newsbtc.com/altcoin-news/starknet-price-rally-zcash-1000/)** — NewsBTC · 2026-12-31 · `Layer 2` `Markets`
   Zcash cleared $1,000 first. Starknet held 8 cents longer. Buyers who waited for those two prices saw almost the same return by 07:00 UTC.
-- **['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes)** — CoinDesk · 2026-12-31 · `Bitcoin` `Markets`
-- **[Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers](https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers)** — Decrypt · 2026-12-31 · `Bitcoin` `Regulation` `AI`
-  In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.
-- **[How AI and Quantum Fears Crashed Bitcoin in 2026](https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026)** — Decrypt · 2026-12-31 · `Bitcoin` `AI`
-  In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.
 - **[0x00 Validators Are Going Away, Starting with Heze](https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators)** — Ethereum Foundation · 2026-12-31 · `Ethereum`
   Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Heze network upgrade on the consensus layer, expected in 2027, Ethereum will no longer create validators with 0x00 credentials. A deposit that tries to create one will be skipped, and the deposited ETH wil…
 - **[South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks](https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu)** — Bitcoin Magazine · 2026-12-30 · `Bitcoin`
@@ -62,5 +64,3 @@
   Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by c…
 - **[Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test](https://www.newsbtc.com/bitcoin-news/bitcoin-2026-loss-2027-recovery/)** — NewsBTC · 2026-12-30 · `Bitcoin`
   Bitcoin lost 45% through December 29. A recovery to $64,000 in 2027 would still leave a 27% loss for buyers at the end of 2025.
-- **[Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins](https://www.newsbtc.com/news/ethereum/ethereum-2027-price-forecast-eth-supply/)** — NewsBTC · 2026-12-30 · `Ethereum` `Markets`
-  Ethereum added a million coins while ETH fell 48%. Compare the fee burn, supply growth and the two price levels behind a $2,050 forecast for 2027.
